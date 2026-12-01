@@ -1,0 +1,29 @@
+# HealthTech lab database: PostgreSQL 16 on "modest hardware, default settings".
+# Resource caps (2 CPU / 2 GB) are deliberate so timings reflect a modest server,
+# not the developer laptop. Record these in the measurement report.
+
+services:
+  db:
+    image: postgres:16
+    container_name: healthtech-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data      # database files survive container restarts
+      - ./:/workspace:ro                     # project folder, READ-ONLY, so psql can run schema.sql / load.sql
+    working_dir: /workspace                  # load.sql uses relative paths: data/*.csv
+    cpus: "2"
+    mem_limit: 2g
+    shm_size: 256m                           # room for parallel query workers
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

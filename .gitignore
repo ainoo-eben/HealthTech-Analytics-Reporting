@@ -1,1 +1,6 @@
-/notes.md
+notes/
+.claude/
+data/
+.env
+.venv/
+__pycache__/
