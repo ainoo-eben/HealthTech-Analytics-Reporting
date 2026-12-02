@@ -1,0 +1,41 @@
+Finalize GroupAggregate  (cost=89205.55..91753.39 rows=8760 width=108) (actual time=2298.821..2349.658 rows=312 loops=1)
+  Group Key: (COALESCE(s.specialty_name, 'Unattributed (no matching encounter)'::text)), ((date_trunc('month'::text, (b.billed_at)::timestamp with time zone))::date)
+  Buffers: shared hit=2175 read=31584, temp read=14067 written=14204
+  ->  Gather Merge  (cost=89205.55..91249.69 rows=17520 width=108) (actual time=2297.856..2347.346 rows=936 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=2175 read=31584, temp read=14067 written=14204
+        ->  Sort  (cost=88205.53..88227.43 rows=8760 width=108) (actual time=2291.731..2291.775 rows=312 loops=3)
+              Sort Key: (COALESCE(s.specialty_name, 'Unattributed (no matching encounter)'::text)), ((date_trunc('month'::text, (b.billed_at)::timestamp with time zone))::date)
+              Sort Method: quicksort  Memory: 82kB
+              Buffers: shared hit=2175 read=31584, temp read=14067 written=14204
+              Worker 0:  Sort Method: quicksort  Memory: 82kB
+              Worker 1:  Sort Method: quicksort  Memory: 82kB
+              ->  Partial HashAggregate  (cost=87434.79..87631.89 rows=8760 width=108) (actual time=2290.373..2290.772 rows=312 loops=3)
+                    Group Key: COALESCE(s.specialty_name, 'Unattributed (no matching encounter)'::text), (date_trunc('month'::text, (b.billed_at)::timestamp with time zone))::date
+                    Batches: 1  Memory Usage: 657kB
+                    Buffers: shared hit=2143 read=31584, temp read=14067 written=14204
+                    Worker 0:  Batches: 1  Memory Usage: 657kB
+                    Worker 1:  Batches: 1  Memory Usage: 657kB
+                    ->  Hash Left Join  (cost=36568.67..78896.54 rows=683060 width=49) (actual time=690.911..1820.944 rows=546448 loops=3)
+                          Hash Cond: (e.specialty_id = s.specialty_id)
+                          Buffers: shared hit=2143 read=31584, temp read=14067 written=14204
+                          ->  Parallel Hash Left Join  (cost=36567.40..71346.03 rows=683060 width=21) (actual time=690.862..1353.266 rows=546448 loops=3)
+                                Hash Cond: (b.encounter_id = e.encounter_id)
+                                Buffers: shared hit=2140 read=31584, temp read=14067 written=14204
+                                ->  Parallel Seq Scan on billing b  (cost=0.00..22270.60 rows=683060 width=21) (actual time=0.074..172.026 rows=546448 loops=3)
+                                      Buffers: shared hit=1056 read=14384
+                                ->  Parallel Hash  (cost=25190.40..25190.40 rows=693440 width=8) (actual time=295.982..295.983 rows=554752 loops=3)
+                                      Buckets: 262144  Batches: 16  Memory Usage: 6176kB
+                                      Buffers: shared hit=1056 read=17200, temp written=5432
+                                      ->  Parallel Seq Scan on encounters e  (cost=0.00..25190.40 rows=693440 width=8) (actual time=0.055..154.215 rows=554752 loops=3)
+                                            Buffers: shared hit=1056 read=17200
+                          ->  Hash  (cost=1.12..1.12 rows=12 width=18) (actual time=0.021..0.022 rows=12 loops=3)
+                                Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                Buffers: shared hit=3
+                                ->  Seq Scan on specialties s  (cost=0.00..1.12 rows=12 width=18) (actual time=0.016..0.018 rows=12 loops=3)
+                                      Buffers: shared hit=3
+Planning:
+  Buffers: shared hit=266
+Planning Time: 1.490 ms
+Execution Time: 2350.317 ms

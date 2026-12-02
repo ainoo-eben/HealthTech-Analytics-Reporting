@@ -1,0 +1,27 @@
+Incremental Sort  (cost=85349.75..95184.96 rows=26280 width=52) (actual time=1349.940..1893.116 rows=864 loops=1)
+  Sort Key: s.specialty_name, (((date_trunc('month'::text, (e.admission_date)::timestamp with time zone)))::date), e.visit_type
+  Presorted Key: s.specialty_name
+  Full-sort Groups: 12  Sort Method: quicksort  Average Memory: 30kB  Peak Memory: 30kB
+  Pre-sorted Groups: 12  Sort Method: quicksort  Average Memory: 30kB  Peak Memory: 30kB
+  Buffers: shared hit=365 read=5744, temp read=3617 written=3629
+  ->  GroupAggregate  (cost=84485.53..93398.11 rows=26280 width=52) (actual time=1319.097..1891.973 rows=864 loops=1)
+        Group Key: s.specialty_name, (date_trunc('month'::text, (e.admission_date)::timestamp with time zone)), e.visit_type
+        Buffers: shared hit=359 read=5744, temp read=3617 written=3629
+        ->  Sort  (cost=84485.53..85872.41 rows=554752 width=40) (actual time=1318.863..1788.284 rows=554752 loops=1)
+              Sort Key: s.specialty_name, (date_trunc('month'::text, (e.admission_date)::timestamp with time zone)), e.visit_type, e.patient_id
+              Sort Method: external merge  Disk: 28936kB
+              Buffers: shared hit=359 read=5744, temp read=3617 written=3629
+              ->  Hash Left Join  (cost=1.27..16389.07 rows=554752 width=40) (actual time=0.107..293.624 rows=554752 loops=1)
+                    Hash Cond: (e.specialty_id = s.specialty_id)
+                    Buffers: shared hit=353 read=5744
+                    ->  Seq Scan on encounters e  (cost=0.00..11643.52 rows=554752 width=22) (actual time=0.055..53.466 rows=554752 loops=1)
+                          Buffers: shared hit=352 read=5744
+                    ->  Hash  (cost=1.12..1.12 rows=12 width=18) (actual time=0.024..0.025 rows=12 loops=1)
+                          Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                          Buffers: shared hit=1
+                          ->  Seq Scan on specialties s  (cost=0.00..1.12 rows=12 width=18) (actual time=0.006..0.009 rows=12 loops=1)
+                                Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=149
+Planning Time: 0.839 ms
+Execution Time: 1895.951 ms
