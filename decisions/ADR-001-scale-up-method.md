@@ -81,6 +81,16 @@ I scale the four visit-level tables by writing them `factor` times. Copy 0 is th
     | Visit after an "expired" discharge | 1,970 | 10,015 | 5.1× (expected rise) |
     | Next visit within 30 days | 33,463 | 262,418 | 7.8× (expected rise) |
 
+  - **Scale fingerprint, sample → ×12** (the growth test): every exact-multiple metric is exactly 12× (encounters 1,664,256; billing 1,639,344; orphan bills 3,732; duplicate bill copies 5,040; department empty 689,208). Three metrics differ, as expected:
+
+    | Metric | Sample | ×12 | Ratio |
+    |---|---|---|---|
+    | Duplicate encounters (extra) | 262 | 3,214 | 12.27× (70 chance collisions: copies landing on the same patient, day and provider) |
+    | Visit after an "expired" discharge | 1,970 | 31,408 | 15.9× |
+    | Next visit within 30 days | 33,463 | 1,275,117 | 38.1× (77% of all visits) |
+
+  - **Limit found at ×12:** about 41 visits per patient over two years, against about 12 implied by the brief for production. Readmission answers at ×12 are therefore artefacts and are not reported. Q3's timing at ×12 is an upper bound, because its work grows with visits per patient, not just with total rows.
+
 - (+) **Challenges it withstands:**
   - **A defect in the first version was caught by this test and fixed.** Orphan patient IDs were originally left unchanged, so every copy of an orphan visit duplicated the original visit: duplicate encounters came out at 1,336 instead of ≈1,048. Orphan patient IDs are now shifted by the copy offset, like orphan bill references.
   - **Self-duplication:** the reassignment is a shuffled cycle where copy *k* moves each history *k* places, so no patient receives their own history and no patient receives the same history twice.
