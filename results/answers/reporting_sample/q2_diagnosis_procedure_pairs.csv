@@ -1,0 +1,301 @@
+icd10_code,icd10_description,cpt_code,cpt_description,encounters
+C50.911,Malignant neoplasm of unspecified site of right female breast,96413,"Chemotherapy administration, intravenous infusion",1619
+N39.0,"Urinary tract infection, site not specified",99213,"Office/outpatient visit, established patient, low complexity",897
+I10,Essential (primary) hypertension,99213,"Office/outpatient visit, established patient, low complexity",863
+I50.9,"Heart failure, unspecified",27130,Total hip arthroplasty,843
+J44.9,"Chronic obstructive pulmonary disease, unspecified",99213,"Office/outpatient visit, established patient, low complexity",840
+B50.9,"Plasmodium falciparum malaria, unspecified",59400,Routine obstetric care including antepartum care and vaginal delivery,839
+E78.5,"Hyperlipidaemia, unspecified",99213,"Office/outpatient visit, established patient, low complexity",839
+O80,Encounter for full-term uncomplicated delivery,90837,"Psychotherapy, 60 minutes",838
+I10,Essential (primary) hypertension,90471,Immunisation administration,835
+Z38.00,"Single liveborn infant, delivered vaginally",36415,Collection of venous blood by venipuncture,831
+N18.3,"Chronic kidney disease, stage 3",27130,Total hip arthroplasty,828
+K35.80,Unspecified acute appendicitis,71046,"Radiologic examination, chest, 2 views",827
+Z38.00,"Single liveborn infant, delivered vaginally",85025,Complete blood count with differential,827
+R07.9,"Chest pain, unspecified",71046,"Radiologic examination, chest, 2 views",825
+C50.911,Malignant neoplasm of unspecified site of right female breast,90837,"Psychotherapy, 60 minutes",824
+I50.9,"Heart failure, unspecified",90837,"Psychotherapy, 60 minutes",824
+J18.9,"Pneumonia, unspecified organism",36415,Collection of venous blood by venipuncture,824
+E11.9,Type 2 diabetes mellitus without complications,50590,"Lithotripsy, extracorporeal shock wave",823
+N18.3,"Chronic kidney disease, stage 3",85025,Complete blood count with differential,823
+J18.9,"Pneumonia, unspecified organism",90837,"Psychotherapy, 60 minutes",821
+R07.9,"Chest pain, unspecified",50590,"Lithotripsy, extracorporeal shock wave",820
+N18.3,"Chronic kidney disease, stage 3",90471,Immunisation administration,819
+A09,Infectious gastroenteritis and colitis,96413,"Chemotherapy administration, intravenous infusion",818
+N18.3,"Chronic kidney disease, stage 3",50590,"Lithotripsy, extracorporeal shock wave",818
+N18.3,"Chronic kidney disease, stage 3",59400,Routine obstetric care including antepartum care and vaginal delivery,818
+R07.9,"Chest pain, unspecified",59400,Routine obstetric care including antepartum care and vaginal delivery,818
+B50.9,"Plasmodium falciparum malaria, unspecified",96413,"Chemotherapy administration, intravenous infusion",817
+S72.001A,Fracture of unspecified part of neck of right femur,96413,"Chemotherapy administration, intravenous infusion",815
+S72.001A,Fracture of unspecified part of neck of right femur,99213,"Office/outpatient visit, established patient, low complexity",815
+J18.9,"Pneumonia, unspecified organism",31500,"Intubation, endotracheal, emergency procedure",814
+J44.9,"Chronic obstructive pulmonary disease, unspecified",85025,Complete blood count with differential,814
+I63.9,"Cerebral infarction, unspecified",80053,Comprehensive metabolic panel,813
+F32.9,"Major depressive disorder, single episode",71046,"Radiologic examination, chest, 2 views",812
+I63.9,"Cerebral infarction, unspecified",90837,"Psychotherapy, 60 minutes",812
+N39.0,"Urinary tract infection, site not specified",44970,Laparoscopic appendectomy,812
+E11.9,Type 2 diabetes mellitus without complications,99213,"Office/outpatient visit, established patient, low complexity",811
+R07.9,"Chest pain, unspecified",31500,"Intubation, endotracheal, emergency procedure",811
+I10,Essential (primary) hypertension,90837,"Psychotherapy, 60 minutes",810
+K35.80,Unspecified acute appendicitis,96413,"Chemotherapy administration, intravenous infusion",810
+E78.5,"Hyperlipidaemia, unspecified",50590,"Lithotripsy, extracorporeal shock wave",809
+I10,Essential (primary) hypertension,27130,Total hip arthroplasty,809
+J18.9,"Pneumonia, unspecified organism",27130,Total hip arthroplasty,809
+J45.909,"Unspecified asthma, uncomplicated",36415,Collection of venous blood by venipuncture,809
+B50.9,"Plasmodium falciparum malaria, unspecified",27130,Total hip arthroplasty,808
+J45.909,"Unspecified asthma, uncomplicated",31500,"Intubation, endotracheal, emergency procedure",808
+K35.80,Unspecified acute appendicitis,36415,Collection of venous blood by venipuncture,808
+R07.9,"Chest pain, unspecified",99285,"Emergency department visit, high complexity",808
+C50.911,Malignant neoplasm of unspecified site of right female breast,59400,Routine obstetric care including antepartum care and vaginal delivery,807
+F32.9,"Major depressive disorder, single episode",27130,Total hip arthroplasty,807
+J44.9,"Chronic obstructive pulmonary disease, unspecified",90837,"Psychotherapy, 60 minutes",807
+D57.1,Sickle-cell disease without crisis,99213,"Office/outpatient visit, established patient, low complexity",806
+N39.0,"Urinary tract infection, site not specified",85025,Complete blood count with differential,806
+R07.9,"Chest pain, unspecified",90471,Immunisation administration,806
+I63.9,"Cerebral infarction, unspecified",93000,"Electrocardiogram, routine, with interpretation",805
+J18.9,"Pneumonia, unspecified organism",85025,Complete blood count with differential,805
+S72.001A,Fracture of unspecified part of neck of right femur,90837,"Psychotherapy, 60 minutes",805
+B50.9,"Plasmodium falciparum malaria, unspecified",93000,"Electrocardiogram, routine, with interpretation",804
+I63.9,"Cerebral infarction, unspecified",59400,Routine obstetric care including antepartum care and vaginal delivery,804
+J45.909,"Unspecified asthma, uncomplicated",27130,Total hip arthroplasty,804
+N39.0,"Urinary tract infection, site not specified",59400,Routine obstetric care including antepartum care and vaginal delivery,804
+E78.5,"Hyperlipidaemia, unspecified",96413,"Chemotherapy administration, intravenous infusion",803
+F32.9,"Major depressive disorder, single episode",85025,Complete blood count with differential,803
+J45.909,"Unspecified asthma, uncomplicated",90471,Immunisation administration,803
+N18.3,"Chronic kidney disease, stage 3",99213,"Office/outpatient visit, established patient, low complexity",803
+E11.9,Type 2 diabetes mellitus without complications,36415,Collection of venous blood by venipuncture,802
+I50.9,"Heart failure, unspecified",80053,Comprehensive metabolic panel,802
+J44.9,"Chronic obstructive pulmonary disease, unspecified",59400,Routine obstetric care including antepartum care and vaginal delivery,802
+O80,Encounter for full-term uncomplicated delivery,85025,Complete blood count with differential,802
+S72.001A,Fracture of unspecified part of neck of right femur,99285,"Emergency department visit, high complexity",802
+I10,Essential (primary) hypertension,36415,Collection of venous blood by venipuncture,801
+I10,Essential (primary) hypertension,59400,Routine obstetric care including antepartum care and vaginal delivery,800
+N39.0,"Urinary tract infection, site not specified",93000,"Electrocardiogram, routine, with interpretation",800
+S72.001A,Fracture of unspecified part of neck of right femur,31500,"Intubation, endotracheal, emergency procedure",800
+E11.9,Type 2 diabetes mellitus without complications,96413,"Chemotherapy administration, intravenous infusion",799
+E78.5,"Hyperlipidaemia, unspecified",36415,Collection of venous blood by venipuncture,799
+E78.5,"Hyperlipidaemia, unspecified",93000,"Electrocardiogram, routine, with interpretation",799
+F32.9,"Major depressive disorder, single episode",44970,Laparoscopic appendectomy,799
+F32.9,"Major depressive disorder, single episode",99213,"Office/outpatient visit, established patient, low complexity",799
+I50.9,"Heart failure, unspecified",90471,Immunisation administration,799
+I63.9,"Cerebral infarction, unspecified",96413,"Chemotherapy administration, intravenous infusion",799
+S72.001A,Fracture of unspecified part of neck of right femur,85025,Complete blood count with differential,799
+C50.911,Malignant neoplasm of unspecified site of right female breast,99213,"Office/outpatient visit, established patient, low complexity",798
+E11.9,Type 2 diabetes mellitus without complications,59400,Routine obstetric care including antepartum care and vaginal delivery,798
+B50.9,"Plasmodium falciparum malaria, unspecified",36415,Collection of venous blood by venipuncture,797
+D57.1,Sickle-cell disease without crisis,71046,"Radiologic examination, chest, 2 views",797
+E78.5,"Hyperlipidaemia, unspecified",90837,"Psychotherapy, 60 minutes",797
+K35.80,Unspecified acute appendicitis,44970,Laparoscopic appendectomy,797
+N18.3,"Chronic kidney disease, stage 3",93000,"Electrocardiogram, routine, with interpretation",797
+I10,Essential (primary) hypertension,71046,"Radiologic examination, chest, 2 views",796
+J18.9,"Pneumonia, unspecified organism",80053,Comprehensive metabolic panel,796
+J45.909,"Unspecified asthma, uncomplicated",44970,Laparoscopic appendectomy,796
+B50.9,"Plasmodium falciparum malaria, unspecified",31500,"Intubation, endotracheal, emergency procedure",795
+E78.5,"Hyperlipidaemia, unspecified",44970,Laparoscopic appendectomy,795
+F32.9,"Major depressive disorder, single episode",93000,"Electrocardiogram, routine, with interpretation",795
+I63.9,"Cerebral infarction, unspecified",99213,"Office/outpatient visit, established patient, low complexity",795
+Z38.00,"Single liveborn infant, delivered vaginally",99285,"Emergency department visit, high complexity",795
+A09,Infectious gastroenteritis and colitis,27130,Total hip arthroplasty,794
+A09,Infectious gastroenteritis and colitis,36415,Collection of venous blood by venipuncture,794
+E78.5,"Hyperlipidaemia, unspecified",90471,Immunisation administration,794
+I50.9,"Heart failure, unspecified",50590,"Lithotripsy, extracorporeal shock wave",794
+I50.9,"Heart failure, unspecified",59400,Routine obstetric care including antepartum care and vaginal delivery,794
+I50.9,"Heart failure, unspecified",71046,"Radiologic examination, chest, 2 views",794
+J45.909,"Unspecified asthma, uncomplicated",90837,"Psychotherapy, 60 minutes",794
+A09,Infectious gastroenteritis and colitis,90837,"Psychotherapy, 60 minutes",793
+F32.9,"Major depressive disorder, single episode",90471,Immunisation administration,793
+I63.9,"Cerebral infarction, unspecified",99285,"Emergency department visit, high complexity",793
+N39.0,"Urinary tract infection, site not specified",31500,"Intubation, endotracheal, emergency procedure",793
+Z38.00,"Single liveborn infant, delivered vaginally",90471,Immunisation administration,793
+A09,Infectious gastroenteritis and colitis,71046,"Radiologic examination, chest, 2 views",792
+I10,Essential (primary) hypertension,85025,Complete blood count with differential,792
+J45.909,"Unspecified asthma, uncomplicated",96413,"Chemotherapy administration, intravenous infusion",792
+D57.1,Sickle-cell disease without crisis,90837,"Psychotherapy, 60 minutes",791
+S72.001A,Fracture of unspecified part of neck of right femur,90471,Immunisation administration,791
+J44.9,"Chronic obstructive pulmonary disease, unspecified",93000,"Electrocardiogram, routine, with interpretation",790
+R07.9,"Chest pain, unspecified",44970,Laparoscopic appendectomy,790
+O80,Encounter for full-term uncomplicated delivery,31500,"Intubation, endotracheal, emergency procedure",789
+S72.001A,Fracture of unspecified part of neck of right femur,27130,Total hip arthroplasty,789
+Z38.00,"Single liveborn infant, delivered vaginally",50590,"Lithotripsy, extracorporeal shock wave",789
+C50.911,Malignant neoplasm of unspecified site of right female breast,36415,Collection of venous blood by venipuncture,788
+E11.9,Type 2 diabetes mellitus without complications,99285,"Emergency department visit, high complexity",788
+E78.5,"Hyperlipidaemia, unspecified",99285,"Emergency department visit, high complexity",788
+I50.9,"Heart failure, unspecified",93000,"Electrocardiogram, routine, with interpretation",788
+R07.9,"Chest pain, unspecified",93000,"Electrocardiogram, routine, with interpretation",788
+A09,Infectious gastroenteritis and colitis,44970,Laparoscopic appendectomy,787
+A09,Infectious gastroenteritis and colitis,93000,"Electrocardiogram, routine, with interpretation",787
+D57.1,Sickle-cell disease without crisis,27130,Total hip arthroplasty,787
+I10,Essential (primary) hypertension,44970,Laparoscopic appendectomy,787
+I10,Essential (primary) hypertension,99285,"Emergency department visit, high complexity",787
+I63.9,"Cerebral infarction, unspecified",85025,Complete blood count with differential,787
+N18.3,"Chronic kidney disease, stage 3",90837,"Psychotherapy, 60 minutes",787
+Z38.00,"Single liveborn infant, delivered vaginally",59400,Routine obstetric care including antepartum care and vaginal delivery,787
+B50.9,"Plasmodium falciparum malaria, unspecified",50590,"Lithotripsy, extracorporeal shock wave",786
+J18.9,"Pneumonia, unspecified organism",59400,Routine obstetric care including antepartum care and vaginal delivery,786
+D57.1,Sickle-cell disease without crisis,36415,Collection of venous blood by venipuncture,785
+F32.9,"Major depressive disorder, single episode",50590,"Lithotripsy, extracorporeal shock wave",785
+I50.9,"Heart failure, unspecified",99213,"Office/outpatient visit, established patient, low complexity",785
+J44.9,"Chronic obstructive pulmonary disease, unspecified",90471,Immunisation administration,785
+N18.3,"Chronic kidney disease, stage 3",71046,"Radiologic examination, chest, 2 views",785
+O80,Encounter for full-term uncomplicated delivery,99285,"Emergency department visit, high complexity",785
+R07.9,"Chest pain, unspecified",36415,Collection of venous blood by venipuncture,785
+B50.9,"Plasmodium falciparum malaria, unspecified",90837,"Psychotherapy, 60 minutes",783
+C50.911,Malignant neoplasm of unspecified site of right female breast,93000,"Electrocardiogram, routine, with interpretation",783
+I10,Essential (primary) hypertension,50590,"Lithotripsy, extracorporeal shock wave",783
+I63.9,"Cerebral infarction, unspecified",31500,"Intubation, endotracheal, emergency procedure",783
+J44.9,"Chronic obstructive pulmonary disease, unspecified",27130,Total hip arthroplasty,783
+J45.909,"Unspecified asthma, uncomplicated",99285,"Emergency department visit, high complexity",783
+N39.0,"Urinary tract infection, site not specified",36415,Collection of venous blood by venipuncture,783
+R07.9,"Chest pain, unspecified",96413,"Chemotherapy administration, intravenous infusion",783
+J18.9,"Pneumonia, unspecified organism",71046,"Radiologic examination, chest, 2 views",782
+J44.9,"Chronic obstructive pulmonary disease, unspecified",50590,"Lithotripsy, extracorporeal shock wave",782
+J45.909,"Unspecified asthma, uncomplicated",93000,"Electrocardiogram, routine, with interpretation",782
+A09,Infectious gastroenteritis and colitis,85025,Complete blood count with differential,781
+D57.1,Sickle-cell disease without crisis,99285,"Emergency department visit, high complexity",781
+E11.9,Type 2 diabetes mellitus without complications,44970,Laparoscopic appendectomy,781
+F32.9,"Major depressive disorder, single episode",36415,Collection of venous blood by venipuncture,781
+J18.9,"Pneumonia, unspecified organism",50590,"Lithotripsy, extracorporeal shock wave",781
+J18.9,"Pneumonia, unspecified organism",99213,"Office/outpatient visit, established patient, low complexity",781
+N39.0,"Urinary tract infection, site not specified",80053,Comprehensive metabolic panel,781
+B50.9,"Plasmodium falciparum malaria, unspecified",90471,Immunisation administration,780
+E11.9,Type 2 diabetes mellitus without complications,93000,"Electrocardiogram, routine, with interpretation",780
+J18.9,"Pneumonia, unspecified organism",44970,Laparoscopic appendectomy,780
+N39.0,"Urinary tract infection, site not specified",90837,"Psychotherapy, 60 minutes",780
+N18.3,"Chronic kidney disease, stage 3",96413,"Chemotherapy administration, intravenous infusion",779
+R07.9,"Chest pain, unspecified",85025,Complete blood count with differential,779
+E78.5,"Hyperlipidaemia, unspecified",59400,Routine obstetric care including antepartum care and vaginal delivery,778
+I63.9,"Cerebral infarction, unspecified",90471,Immunisation administration,778
+J44.9,"Chronic obstructive pulmonary disease, unspecified",36415,Collection of venous blood by venipuncture,778
+J44.9,"Chronic obstructive pulmonary disease, unspecified",44970,Laparoscopic appendectomy,778
+K35.80,Unspecified acute appendicitis,50590,"Lithotripsy, extracorporeal shock wave",778
+E11.9,Type 2 diabetes mellitus without complications,31500,"Intubation, endotracheal, emergency procedure",777
+I10,Essential (primary) hypertension,93000,"Electrocardiogram, routine, with interpretation",777
+I10,Essential (primary) hypertension,96413,"Chemotherapy administration, intravenous infusion",777
+O80,Encounter for full-term uncomplicated delivery,36415,Collection of venous blood by venipuncture,777
+A09,Infectious gastroenteritis and colitis,90471,Immunisation administration,776
+E78.5,"Hyperlipidaemia, unspecified",85025,Complete blood count with differential,776
+S72.001A,Fracture of unspecified part of neck of right femur,44970,Laparoscopic appendectomy,776
+A09,Infectious gastroenteritis and colitis,80053,Comprehensive metabolic panel,775
+N39.0,"Urinary tract infection, site not specified",71046,"Radiologic examination, chest, 2 views",775
+R07.9,"Chest pain, unspecified",80053,Comprehensive metabolic panel,775
+D57.1,Sickle-cell disease without crisis,59400,Routine obstetric care including antepartum care and vaginal delivery,774
+J44.9,"Chronic obstructive pulmonary disease, unspecified",71046,"Radiologic examination, chest, 2 views",774
+J45.909,"Unspecified asthma, uncomplicated",99213,"Office/outpatient visit, established patient, low complexity",774
+K35.80,Unspecified acute appendicitis,27130,Total hip arthroplasty,774
+B50.9,"Plasmodium falciparum malaria, unspecified",99213,"Office/outpatient visit, established patient, low complexity",773
+I50.9,"Heart failure, unspecified",36415,Collection of venous blood by venipuncture,773
+O80,Encounter for full-term uncomplicated delivery,59400,Routine obstetric care including antepartum care and vaginal delivery,773
+N18.3,"Chronic kidney disease, stage 3",31500,"Intubation, endotracheal, emergency procedure",772
+R07.9,"Chest pain, unspecified",90837,"Psychotherapy, 60 minutes",772
+C50.911,Malignant neoplasm of unspecified site of right female breast,71046,"Radiologic examination, chest, 2 views",771
+E11.9,Type 2 diabetes mellitus without complications,85025,Complete blood count with differential,771
+N18.3,"Chronic kidney disease, stage 3",44970,Laparoscopic appendectomy,771
+Z38.00,"Single liveborn infant, delivered vaginally",93000,"Electrocardiogram, routine, with interpretation",770
+F32.9,"Major depressive disorder, single episode",96413,"Chemotherapy administration, intravenous infusion",769
+A09,Infectious gastroenteritis and colitis,99285,"Emergency department visit, high complexity",768
+C50.911,Malignant neoplasm of unspecified site of right female breast,27130,Total hip arthroplasty,768
+D57.1,Sickle-cell disease without crisis,50590,"Lithotripsy, extracorporeal shock wave",768
+F32.9,"Major depressive disorder, single episode",90837,"Psychotherapy, 60 minutes",768
+I50.9,"Heart failure, unspecified",44970,Laparoscopic appendectomy,768
+S72.001A,Fracture of unspecified part of neck of right femur,59400,Routine obstetric care including antepartum care and vaginal delivery,768
+B50.9,"Plasmodium falciparum malaria, unspecified",80053,Comprehensive metabolic panel,767
+J18.9,"Pneumonia, unspecified organism",93000,"Electrocardiogram, routine, with interpretation",767
+S72.001A,Fracture of unspecified part of neck of right femur,93000,"Electrocardiogram, routine, with interpretation",767
+E11.9,Type 2 diabetes mellitus without complications,80053,Comprehensive metabolic panel,766
+E11.9,Type 2 diabetes mellitus without complications,90471,Immunisation administration,766
+E11.9,Type 2 diabetes mellitus without complications,90837,"Psychotherapy, 60 minutes",766
+K35.80,Unspecified acute appendicitis,90471,Immunisation administration,766
+B50.9,"Plasmodium falciparum malaria, unspecified",44970,Laparoscopic appendectomy,765
+C50.911,Malignant neoplasm of unspecified site of right female breast,99285,"Emergency department visit, high complexity",765
+E11.9,Type 2 diabetes mellitus without complications,71046,"Radiologic examination, chest, 2 views",765
+I63.9,"Cerebral infarction, unspecified",36415,Collection of venous blood by venipuncture,765
+R07.9,"Chest pain, unspecified",27130,Total hip arthroplasty,765
+F32.9,"Major depressive disorder, single episode",80053,Comprehensive metabolic panel,764
+J44.9,"Chronic obstructive pulmonary disease, unspecified",96413,"Chemotherapy administration, intravenous infusion",764
+J45.909,"Unspecified asthma, uncomplicated",71046,"Radiologic examination, chest, 2 views",764
+K35.80,Unspecified acute appendicitis,59400,Routine obstetric care including antepartum care and vaginal delivery,764
+O80,Encounter for full-term uncomplicated delivery,96413,"Chemotherapy administration, intravenous infusion",764
+K35.80,Unspecified acute appendicitis,85025,Complete blood count with differential,763
+S72.001A,Fracture of unspecified part of neck of right femur,36415,Collection of venous blood by venipuncture,763
+C50.911,Malignant neoplasm of unspecified site of right female breast,90471,Immunisation administration,762
+D57.1,Sickle-cell disease without crisis,96413,"Chemotherapy administration, intravenous infusion",762
+I50.9,"Heart failure, unspecified",31500,"Intubation, endotracheal, emergency procedure",762
+I63.9,"Cerebral infarction, unspecified",44970,Laparoscopic appendectomy,762
+J18.9,"Pneumonia, unspecified organism",99285,"Emergency department visit, high complexity",762
+J44.9,"Chronic obstructive pulmonary disease, unspecified",80053,Comprehensive metabolic panel,762
+K35.80,Unspecified acute appendicitis,99285,"Emergency department visit, high complexity",762
+N39.0,"Urinary tract infection, site not specified",27130,Total hip arthroplasty,762
+O80,Encounter for full-term uncomplicated delivery,99213,"Office/outpatient visit, established patient, low complexity",762
+C50.911,Malignant neoplasm of unspecified site of right female breast,31500,"Intubation, endotracheal, emergency procedure",761
+I10,Essential (primary) hypertension,80053,Comprehensive metabolic panel,761
+I50.9,"Heart failure, unspecified",85025,Complete blood count with differential,761
+J18.9,"Pneumonia, unspecified organism",90471,Immunisation administration,761
+Z38.00,"Single liveborn infant, delivered vaginally",90837,"Psychotherapy, 60 minutes",761
+A09,Infectious gastroenteritis and colitis,59400,Routine obstetric care including antepartum care and vaginal delivery,760
+I50.9,"Heart failure, unspecified",96413,"Chemotherapy administration, intravenous infusion",760
+K35.80,Unspecified acute appendicitis,31500,"Intubation, endotracheal, emergency procedure",760
+N39.0,"Urinary tract infection, site not specified",90471,Immunisation administration,760
+O80,Encounter for full-term uncomplicated delivery,50590,"Lithotripsy, extracorporeal shock wave",760
+I63.9,"Cerebral infarction, unspecified",71046,"Radiologic examination, chest, 2 views",759
+S72.001A,Fracture of unspecified part of neck of right femur,71046,"Radiologic examination, chest, 2 views",759
+K35.80,Unspecified acute appendicitis,99213,"Office/outpatient visit, established patient, low complexity",758
+Z38.00,"Single liveborn infant, delivered vaginally",44970,Laparoscopic appendectomy,758
+B50.9,"Plasmodium falciparum malaria, unspecified",71046,"Radiologic examination, chest, 2 views",757
+B50.9,"Plasmodium falciparum malaria, unspecified",99285,"Emergency department visit, high complexity",757
+E78.5,"Hyperlipidaemia, unspecified",71046,"Radiologic examination, chest, 2 views",757
+J18.9,"Pneumonia, unspecified organism",96413,"Chemotherapy administration, intravenous infusion",757
+J44.9,"Chronic obstructive pulmonary disease, unspecified",99285,"Emergency department visit, high complexity",757
+J45.909,"Unspecified asthma, uncomplicated",50590,"Lithotripsy, extracorporeal shock wave",757
+J45.909,"Unspecified asthma, uncomplicated",80053,Comprehensive metabolic panel,757
+K35.80,Unspecified acute appendicitis,90837,"Psychotherapy, 60 minutes",757
+O80,Encounter for full-term uncomplicated delivery,90471,Immunisation administration,757
+Z38.00,"Single liveborn infant, delivered vaginally",99213,"Office/outpatient visit, established patient, low complexity",757
+A09,Infectious gastroenteritis and colitis,50590,"Lithotripsy, extracorporeal shock wave",756
+E11.9,Type 2 diabetes mellitus without complications,27130,Total hip arthroplasty,756
+O80,Encounter for full-term uncomplicated delivery,44970,Laparoscopic appendectomy,756
+E78.5,"Hyperlipidaemia, unspecified",27130,Total hip arthroplasty,755
+Z38.00,"Single liveborn infant, delivered vaginally",96413,"Chemotherapy administration, intravenous infusion",755
+A09,Infectious gastroenteritis and colitis,31500,"Intubation, endotracheal, emergency procedure",754
+N18.3,"Chronic kidney disease, stage 3",80053,Comprehensive metabolic panel,754
+Z38.00,"Single liveborn infant, delivered vaginally",31500,"Intubation, endotracheal, emergency procedure",754
+D57.1,Sickle-cell disease without crisis,85025,Complete blood count with differential,751
+D57.1,Sickle-cell disease without crisis,31500,"Intubation, endotracheal, emergency procedure",750
+I50.9,"Heart failure, unspecified",99285,"Emergency department visit, high complexity",750
+J44.9,"Chronic obstructive pulmonary disease, unspecified",31500,"Intubation, endotracheal, emergency procedure",750
+J45.909,"Unspecified asthma, uncomplicated",59400,Routine obstetric care including antepartum care and vaginal delivery,750
+N18.3,"Chronic kidney disease, stage 3",99285,"Emergency department visit, high complexity",750
+Z38.00,"Single liveborn infant, delivered vaginally",27130,Total hip arthroplasty,750
+B50.9,"Plasmodium falciparum malaria, unspecified",85025,Complete blood count with differential,749
+R07.9,"Chest pain, unspecified",99213,"Office/outpatient visit, established patient, low complexity",747
+K35.80,Unspecified acute appendicitis,80053,Comprehensive metabolic panel,746
+O80,Encounter for full-term uncomplicated delivery,71046,"Radiologic examination, chest, 2 views",746
+F32.9,"Major depressive disorder, single episode",31500,"Intubation, endotracheal, emergency procedure",745
+I10,Essential (primary) hypertension,31500,"Intubation, endotracheal, emergency procedure",745
+E78.5,"Hyperlipidaemia, unspecified",31500,"Intubation, endotracheal, emergency procedure",744
+N39.0,"Urinary tract infection, site not specified",96413,"Chemotherapy administration, intravenous infusion",744
+J45.909,"Unspecified asthma, uncomplicated",85025,Complete blood count with differential,743
+O80,Encounter for full-term uncomplicated delivery,27130,Total hip arthroplasty,743
+E78.5,"Hyperlipidaemia, unspecified",80053,Comprehensive metabolic panel,742
+O80,Encounter for full-term uncomplicated delivery,80053,Comprehensive metabolic panel,742
+D57.1,Sickle-cell disease without crisis,80053,Comprehensive metabolic panel,741
+N39.0,"Urinary tract infection, site not specified",99285,"Emergency department visit, high complexity",741
+A09,Infectious gastroenteritis and colitis,99213,"Office/outpatient visit, established patient, low complexity",740
+C50.911,Malignant neoplasm of unspecified site of right female breast,44970,Laparoscopic appendectomy,739
+F32.9,"Major depressive disorder, single episode",59400,Routine obstetric care including antepartum care and vaginal delivery,739
+N39.0,"Urinary tract infection, site not specified",50590,"Lithotripsy, extracorporeal shock wave",738
+Z38.00,"Single liveborn infant, delivered vaginally",80053,Comprehensive metabolic panel,737
+C50.911,Malignant neoplasm of unspecified site of right female breast,80053,Comprehensive metabolic panel,736
+N18.3,"Chronic kidney disease, stage 3",36415,Collection of venous blood by venipuncture,736
+C50.911,Malignant neoplasm of unspecified site of right female breast,85025,Complete blood count with differential,735
+Z38.00,"Single liveborn infant, delivered vaginally",71046,"Radiologic examination, chest, 2 views",733
+C50.911,Malignant neoplasm of unspecified site of right female breast,50590,"Lithotripsy, extracorporeal shock wave",731
+K35.80,Unspecified acute appendicitis,93000,"Electrocardiogram, routine, with interpretation",730
+I63.9,"Cerebral infarction, unspecified",27130,Total hip arthroplasty,729
+F32.9,"Major depressive disorder, single episode",99285,"Emergency department visit, high complexity",727
+I63.9,"Cerebral infarction, unspecified",50590,"Lithotripsy, extracorporeal shock wave",725
+O80,Encounter for full-term uncomplicated delivery,93000,"Electrocardiogram, routine, with interpretation",725
+D57.1,Sickle-cell disease without crisis,90471,Immunisation administration,723
+S72.001A,Fracture of unspecified part of neck of right femur,80053,Comprehensive metabolic panel,722
+D57.1,Sickle-cell disease without crisis,44970,Laparoscopic appendectomy,721
+S72.001A,Fracture of unspecified part of neck of right femur,50590,"Lithotripsy, extracorporeal shock wave",718
+D57.1,Sickle-cell disease without crisis,93000,"Electrocardiogram, routine, with interpretation",710

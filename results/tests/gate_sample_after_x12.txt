@@ -1,0 +1,25 @@
+Refresh 18 FAILED after 9.7s; previous data kept.
+  Refresh stopped by data-quality gate: encounters_drop_pct = 91.667 (max 5)
+CONTEXT:  PL/pgSQL function ops.fail_if(boolean,text) line 4 at RAISE
+ fact_rows_still_from_x12 
+--------------------------
+                  1661042
+(1 row)
+
+Refresh 19 succeeded in 13.5s
+  staging.encounters                      138,688
+  staging.billing                         136,612
+  staging.diagnoses                       255,612
+  staging.procedures                      126,377
+  rpt.fact_encounter                      138,426
+  rpt.quarantine_encounter                    262
+  rpt.fact_billing                        136,192
+  rpt.quarantine_billing                      420
+  rpt.bridge_encounter_diagnosis          253,510
+  rpt.bridge_encounter_procedure          126,377
+  rpt.dim_provider                            348
+  rpt.dim_patient                          40,521
+  rpt.agg_visits_month                        864
+  rpt.agg_diagnosis_procedure                 300
+  rpt.agg_readmission_month                 1,153
+  rpt.agg_revenue_month                       312

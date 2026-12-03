@@ -1,0 +1,865 @@
+specialty_name,month,visit_type,encounters,distinct_patients,distinct_persons,estimated_department
+Cardiology,2024-09-01,emergency,75,75,75,75
+Cardiology,2024-09-01,inpatient,86,86,86,86
+Cardiology,2024-09-01,outpatient,194,192,192,194
+Cardiology,2024-10-01,emergency,73,73,73,73
+Cardiology,2024-10-01,inpatient,78,78,78,78
+Cardiology,2024-10-01,outpatient,224,223,223,224
+Cardiology,2024-11-01,emergency,85,85,85,85
+Cardiology,2024-11-01,inpatient,84,84,84,84
+Cardiology,2024-11-01,outpatient,202,201,201,202
+Cardiology,2024-12-01,emergency,76,75,75,76
+Cardiology,2024-12-01,inpatient,87,87,87,87
+Cardiology,2024-12-01,outpatient,271,269,269,271
+Cardiology,2025-01-01,emergency,70,70,70,70
+Cardiology,2025-01-01,inpatient,100,100,100,100
+Cardiology,2025-01-01,outpatient,252,252,252,252
+Cardiology,2025-02-01,emergency,71,71,71,71
+Cardiology,2025-02-01,inpatient,64,64,64,64
+Cardiology,2025-02-01,outpatient,189,188,188,189
+Cardiology,2025-03-01,emergency,85,85,85,85
+Cardiology,2025-03-01,inpatient,82,82,82,82
+Cardiology,2025-03-01,outpatient,227,223,223,227
+Cardiology,2025-04-01,emergency,69,69,69,69
+Cardiology,2025-04-01,inpatient,88,88,88,88
+Cardiology,2025-04-01,outpatient,224,222,222,224
+Cardiology,2025-05-01,emergency,91,91,91,91
+Cardiology,2025-05-01,inpatient,76,76,76,76
+Cardiology,2025-05-01,outpatient,222,222,222,222
+Cardiology,2025-06-01,emergency,88,88,88,88
+Cardiology,2025-06-01,inpatient,65,65,65,65
+Cardiology,2025-06-01,outpatient,235,233,233,235
+Cardiology,2025-07-01,emergency,70,70,70,0
+Cardiology,2025-07-01,inpatient,69,68,68,0
+Cardiology,2025-07-01,outpatient,229,228,228,0
+Cardiology,2025-08-01,emergency,76,76,76,0
+Cardiology,2025-08-01,inpatient,101,101,101,0
+Cardiology,2025-08-01,outpatient,202,199,199,0
+Cardiology,2025-09-01,emergency,80,80,80,0
+Cardiology,2025-09-01,inpatient,91,90,90,0
+Cardiology,2025-09-01,outpatient,210,209,209,0
+Cardiology,2025-10-01,emergency,80,80,80,0
+Cardiology,2025-10-01,inpatient,64,64,64,0
+Cardiology,2025-10-01,outpatient,216,215,215,0
+Cardiology,2025-11-01,emergency,85,85,85,0
+Cardiology,2025-11-01,inpatient,79,78,78,0
+Cardiology,2025-11-01,outpatient,232,231,231,0
+Cardiology,2025-12-01,emergency,83,83,83,0
+Cardiology,2025-12-01,inpatient,67,67,67,0
+Cardiology,2025-12-01,outpatient,226,225,225,0
+Cardiology,2026-01-01,emergency,69,69,69,0
+Cardiology,2026-01-01,inpatient,84,84,84,0
+Cardiology,2026-01-01,outpatient,226,224,224,0
+Cardiology,2026-02-01,emergency,63,63,63,0
+Cardiology,2026-02-01,inpatient,63,63,63,0
+Cardiology,2026-02-01,outpatient,178,177,177,0
+Cardiology,2026-03-01,emergency,72,71,71,0
+Cardiology,2026-03-01,inpatient,67,65,65,0
+Cardiology,2026-03-01,outpatient,213,211,211,0
+Cardiology,2026-04-01,emergency,76,76,76,0
+Cardiology,2026-04-01,inpatient,88,88,88,0
+Cardiology,2026-04-01,outpatient,198,198,198,0
+Cardiology,2026-05-01,emergency,69,69,69,0
+Cardiology,2026-05-01,inpatient,80,80,80,0
+Cardiology,2026-05-01,outpatient,204,202,202,0
+Cardiology,2026-06-01,emergency,84,84,84,0
+Cardiology,2026-06-01,inpatient,66,66,66,0
+Cardiology,2026-06-01,outpatient,210,210,210,0
+Cardiology,2026-07-01,emergency,83,83,83,0
+Cardiology,2026-07-01,inpatient,87,87,87,0
+Cardiology,2026-07-01,outpatient,245,241,241,0
+Cardiology,2026-08-01,emergency,85,84,84,0
+Cardiology,2026-08-01,inpatient,82,82,82,0
+Cardiology,2026-08-01,outpatient,232,230,230,0
+Emergency Medicine,2024-09-01,emergency,100,100,100,100
+Emergency Medicine,2024-09-01,inpatient,87,87,87,87
+Emergency Medicine,2024-09-01,outpatient,288,284,284,288
+Emergency Medicine,2024-10-01,emergency,119,117,117,119
+Emergency Medicine,2024-10-01,inpatient,92,92,92,92
+Emergency Medicine,2024-10-01,outpatient,284,281,281,284
+Emergency Medicine,2024-11-01,emergency,93,93,93,93
+Emergency Medicine,2024-11-01,inpatient,97,97,97,97
+Emergency Medicine,2024-11-01,outpatient,296,293,293,296
+Emergency Medicine,2024-12-01,emergency,98,98,98,98
+Emergency Medicine,2024-12-01,inpatient,90,90,90,90
+Emergency Medicine,2024-12-01,outpatient,301,301,301,301
+Emergency Medicine,2025-01-01,emergency,112,112,112,112
+Emergency Medicine,2025-01-01,inpatient,95,95,95,95
+Emergency Medicine,2025-01-01,outpatient,299,296,296,299
+Emergency Medicine,2025-02-01,emergency,109,107,107,109
+Emergency Medicine,2025-02-01,inpatient,79,79,79,79
+Emergency Medicine,2025-02-01,outpatient,244,241,241,244
+Emergency Medicine,2025-03-01,emergency,106,106,106,106
+Emergency Medicine,2025-03-01,inpatient,85,85,85,85
+Emergency Medicine,2025-03-01,outpatient,277,273,273,277
+Emergency Medicine,2025-04-01,emergency,96,96,96,96
+Emergency Medicine,2025-04-01,inpatient,97,97,97,97
+Emergency Medicine,2025-04-01,outpatient,276,274,274,276
+Emergency Medicine,2025-05-01,emergency,99,99,99,99
+Emergency Medicine,2025-05-01,inpatient,94,94,94,94
+Emergency Medicine,2025-05-01,outpatient,296,292,292,296
+Emergency Medicine,2025-06-01,emergency,96,96,96,96
+Emergency Medicine,2025-06-01,inpatient,118,118,118,118
+Emergency Medicine,2025-06-01,outpatient,262,262,262,262
+Emergency Medicine,2025-07-01,emergency,109,109,109,0
+Emergency Medicine,2025-07-01,inpatient,105,105,105,0
+Emergency Medicine,2025-07-01,outpatient,276,274,274,0
+Emergency Medicine,2025-08-01,emergency,113,113,113,0
+Emergency Medicine,2025-08-01,inpatient,97,97,97,0
+Emergency Medicine,2025-08-01,outpatient,297,292,292,0
+Emergency Medicine,2025-09-01,emergency,101,101,101,0
+Emergency Medicine,2025-09-01,inpatient,86,86,86,0
+Emergency Medicine,2025-09-01,outpatient,307,303,303,0
+Emergency Medicine,2025-10-01,emergency,109,107,107,0
+Emergency Medicine,2025-10-01,inpatient,108,108,108,0
+Emergency Medicine,2025-10-01,outpatient,275,273,273,0
+Emergency Medicine,2025-11-01,emergency,90,90,90,0
+Emergency Medicine,2025-11-01,inpatient,92,92,92,0
+Emergency Medicine,2025-11-01,outpatient,249,249,249,0
+Emergency Medicine,2025-12-01,emergency,110,109,109,0
+Emergency Medicine,2025-12-01,inpatient,106,106,106,0
+Emergency Medicine,2025-12-01,outpatient,282,281,281,0
+Emergency Medicine,2026-01-01,emergency,111,111,111,0
+Emergency Medicine,2026-01-01,inpatient,92,92,92,0
+Emergency Medicine,2026-01-01,outpatient,275,269,269,0
+Emergency Medicine,2026-02-01,emergency,104,104,104,0
+Emergency Medicine,2026-02-01,inpatient,90,90,90,0
+Emergency Medicine,2026-02-01,outpatient,284,281,281,0
+Emergency Medicine,2026-03-01,emergency,109,109,109,0
+Emergency Medicine,2026-03-01,inpatient,100,100,100,0
+Emergency Medicine,2026-03-01,outpatient,320,317,317,0
+Emergency Medicine,2026-04-01,emergency,101,101,101,0
+Emergency Medicine,2026-04-01,inpatient,103,102,102,0
+Emergency Medicine,2026-04-01,outpatient,291,289,289,0
+Emergency Medicine,2026-05-01,emergency,104,104,104,0
+Emergency Medicine,2026-05-01,inpatient,120,118,118,0
+Emergency Medicine,2026-05-01,outpatient,325,323,323,0
+Emergency Medicine,2026-06-01,emergency,110,108,108,0
+Emergency Medicine,2026-06-01,inpatient,111,111,111,0
+Emergency Medicine,2026-06-01,outpatient,267,266,266,0
+Emergency Medicine,2026-07-01,emergency,97,97,97,0
+Emergency Medicine,2026-07-01,inpatient,99,98,98,0
+Emergency Medicine,2026-07-01,outpatient,314,313,313,0
+Emergency Medicine,2026-08-01,emergency,118,117,117,0
+Emergency Medicine,2026-08-01,inpatient,103,102,102,0
+Emergency Medicine,2026-08-01,outpatient,298,297,297,0
+General Medicine,2024-09-01,emergency,125,125,125,125
+General Medicine,2024-09-01,inpatient,124,123,123,124
+General Medicine,2024-09-01,outpatient,337,333,333,337
+General Medicine,2024-10-01,emergency,126,125,125,126
+General Medicine,2024-10-01,inpatient,150,148,148,150
+General Medicine,2024-10-01,outpatient,399,397,397,399
+General Medicine,2024-11-01,emergency,135,134,134,135
+General Medicine,2024-11-01,inpatient,148,148,148,148
+General Medicine,2024-11-01,outpatient,382,378,378,382
+General Medicine,2024-12-01,emergency,141,140,140,141
+General Medicine,2024-12-01,inpatient,144,144,144,144
+General Medicine,2024-12-01,outpatient,378,373,373,378
+General Medicine,2025-01-01,emergency,112,112,112,112
+General Medicine,2025-01-01,inpatient,158,157,157,158
+General Medicine,2025-01-01,outpatient,400,397,397,400
+General Medicine,2025-02-01,emergency,132,131,131,132
+General Medicine,2025-02-01,inpatient,122,122,122,122
+General Medicine,2025-02-01,outpatient,387,385,384,387
+General Medicine,2025-03-01,emergency,160,158,158,160
+General Medicine,2025-03-01,inpatient,143,143,143,143
+General Medicine,2025-03-01,outpatient,386,385,385,386
+General Medicine,2025-04-01,emergency,132,132,132,132
+General Medicine,2025-04-01,inpatient,153,148,148,153
+General Medicine,2025-04-01,outpatient,363,360,360,363
+General Medicine,2025-05-01,emergency,116,116,116,116
+General Medicine,2025-05-01,inpatient,148,147,147,148
+General Medicine,2025-05-01,outpatient,406,405,405,406
+General Medicine,2025-06-01,emergency,150,148,148,150
+General Medicine,2025-06-01,inpatient,154,153,153,154
+General Medicine,2025-06-01,outpatient,378,375,375,378
+General Medicine,2025-07-01,emergency,133,132,132,0
+General Medicine,2025-07-01,inpatient,160,160,160,0
+General Medicine,2025-07-01,outpatient,402,399,399,0
+General Medicine,2025-08-01,emergency,134,134,134,0
+General Medicine,2025-08-01,inpatient,128,128,128,0
+General Medicine,2025-08-01,outpatient,402,396,396,0
+General Medicine,2025-09-01,emergency,119,119,119,0
+General Medicine,2025-09-01,inpatient,144,144,144,0
+General Medicine,2025-09-01,outpatient,382,376,376,0
+General Medicine,2025-10-01,emergency,151,150,150,0
+General Medicine,2025-10-01,inpatient,134,133,133,0
+General Medicine,2025-10-01,outpatient,399,392,392,0
+General Medicine,2025-11-01,emergency,132,132,132,0
+General Medicine,2025-11-01,inpatient,133,132,132,0
+General Medicine,2025-11-01,outpatient,374,368,368,0
+General Medicine,2025-12-01,emergency,124,124,124,0
+General Medicine,2025-12-01,inpatient,123,123,123,0
+General Medicine,2025-12-01,outpatient,400,396,396,0
+General Medicine,2026-01-01,emergency,136,135,135,0
+General Medicine,2026-01-01,inpatient,133,131,131,0
+General Medicine,2026-01-01,outpatient,381,375,375,0
+General Medicine,2026-02-01,emergency,117,117,117,0
+General Medicine,2026-02-01,inpatient,128,128,128,0
+General Medicine,2026-02-01,outpatient,346,343,343,0
+General Medicine,2026-03-01,emergency,121,121,121,0
+General Medicine,2026-03-01,inpatient,140,139,139,0
+General Medicine,2026-03-01,outpatient,362,358,358,0
+General Medicine,2026-04-01,emergency,131,131,131,0
+General Medicine,2026-04-01,inpatient,154,154,154,0
+General Medicine,2026-04-01,outpatient,377,373,373,0
+General Medicine,2026-05-01,emergency,150,150,150,0
+General Medicine,2026-05-01,inpatient,114,114,114,0
+General Medicine,2026-05-01,outpatient,394,387,387,0
+General Medicine,2026-06-01,emergency,126,126,126,0
+General Medicine,2026-06-01,inpatient,146,146,146,0
+General Medicine,2026-06-01,outpatient,411,407,407,0
+General Medicine,2026-07-01,emergency,141,139,139,0
+General Medicine,2026-07-01,inpatient,135,135,135,0
+General Medicine,2026-07-01,outpatient,432,427,427,0
+General Medicine,2026-08-01,emergency,130,130,130,0
+General Medicine,2026-08-01,inpatient,155,154,154,0
+General Medicine,2026-08-01,outpatient,420,415,414,0
+General Surgery,2024-09-01,emergency,65,65,65,65
+General Surgery,2024-09-01,inpatient,79,79,79,79
+General Surgery,2024-09-01,outpatient,194,194,194,194
+General Surgery,2024-10-01,emergency,85,85,85,85
+General Surgery,2024-10-01,inpatient,63,62,62,63
+General Surgery,2024-10-01,outpatient,204,203,203,204
+General Surgery,2024-11-01,emergency,58,58,58,58
+General Surgery,2024-11-01,inpatient,73,73,73,73
+General Surgery,2024-11-01,outpatient,192,190,190,192
+General Surgery,2024-12-01,emergency,68,68,68,68
+General Surgery,2024-12-01,inpatient,80,80,80,80
+General Surgery,2024-12-01,outpatient,196,191,191,196
+General Surgery,2025-01-01,emergency,72,72,72,72
+General Surgery,2025-01-01,inpatient,56,56,56,56
+General Surgery,2025-01-01,outpatient,181,181,181,181
+General Surgery,2025-02-01,emergency,69,69,69,69
+General Surgery,2025-02-01,inpatient,53,53,53,53
+General Surgery,2025-02-01,outpatient,164,163,163,164
+General Surgery,2025-03-01,emergency,70,70,70,70
+General Surgery,2025-03-01,inpatient,85,84,84,85
+General Surgery,2025-03-01,outpatient,185,185,185,185
+General Surgery,2025-04-01,emergency,49,49,49,49
+General Surgery,2025-04-01,inpatient,78,78,78,78
+General Surgery,2025-04-01,outpatient,190,189,189,190
+General Surgery,2025-05-01,emergency,64,64,64,64
+General Surgery,2025-05-01,inpatient,62,61,61,62
+General Surgery,2025-05-01,outpatient,196,196,196,196
+General Surgery,2025-06-01,emergency,52,52,52,52
+General Surgery,2025-06-01,inpatient,71,71,71,71
+General Surgery,2025-06-01,outpatient,203,202,202,203
+General Surgery,2025-07-01,emergency,72,72,72,0
+General Surgery,2025-07-01,inpatient,65,64,64,0
+General Surgery,2025-07-01,outpatient,164,164,164,0
+General Surgery,2025-08-01,emergency,67,67,67,0
+General Surgery,2025-08-01,inpatient,76,76,76,0
+General Surgery,2025-08-01,outpatient,177,176,176,0
+General Surgery,2025-09-01,emergency,58,58,58,0
+General Surgery,2025-09-01,inpatient,69,69,69,0
+General Surgery,2025-09-01,outpatient,193,193,193,0
+General Surgery,2025-10-01,emergency,76,76,76,0
+General Surgery,2025-10-01,inpatient,82,82,82,0
+General Surgery,2025-10-01,outpatient,212,209,209,0
+General Surgery,2025-11-01,emergency,59,59,59,0
+General Surgery,2025-11-01,inpatient,76,75,75,0
+General Surgery,2025-11-01,outpatient,219,219,219,0
+General Surgery,2025-12-01,emergency,85,85,85,0
+General Surgery,2025-12-01,inpatient,73,73,73,0
+General Surgery,2025-12-01,outpatient,195,195,195,0
+General Surgery,2026-01-01,emergency,73,73,73,0
+General Surgery,2026-01-01,inpatient,63,63,63,0
+General Surgery,2026-01-01,outpatient,183,182,182,0
+General Surgery,2026-02-01,emergency,62,62,62,0
+General Surgery,2026-02-01,inpatient,66,66,66,0
+General Surgery,2026-02-01,outpatient,197,197,197,0
+General Surgery,2026-03-01,emergency,64,64,64,0
+General Surgery,2026-03-01,inpatient,68,68,68,0
+General Surgery,2026-03-01,outpatient,202,200,200,0
+General Surgery,2026-04-01,emergency,55,54,54,0
+General Surgery,2026-04-01,inpatient,60,60,60,0
+General Surgery,2026-04-01,outpatient,212,210,210,0
+General Surgery,2026-05-01,emergency,84,83,83,0
+General Surgery,2026-05-01,inpatient,81,81,81,0
+General Surgery,2026-05-01,outpatient,214,213,213,0
+General Surgery,2026-06-01,emergency,49,49,49,0
+General Surgery,2026-06-01,inpatient,62,62,62,0
+General Surgery,2026-06-01,outpatient,183,180,180,0
+General Surgery,2026-07-01,emergency,62,62,62,0
+General Surgery,2026-07-01,inpatient,72,72,72,0
+General Surgery,2026-07-01,outpatient,189,187,187,0
+General Surgery,2026-08-01,emergency,76,76,76,0
+General Surgery,2026-08-01,inpatient,81,80,80,0
+General Surgery,2026-08-01,outpatient,192,192,192,0
+Nephrology,2024-09-01,emergency,104,104,104,104
+Nephrology,2024-09-01,inpatient,89,89,89,89
+Nephrology,2024-09-01,outpatient,270,269,269,270
+Nephrology,2024-10-01,emergency,126,126,126,126
+Nephrology,2024-10-01,inpatient,113,113,113,113
+Nephrology,2024-10-01,outpatient,301,298,298,301
+Nephrology,2024-11-01,emergency,102,101,101,102
+Nephrology,2024-11-01,inpatient,96,95,95,96
+Nephrology,2024-11-01,outpatient,297,292,292,297
+Nephrology,2024-12-01,emergency,108,108,108,108
+Nephrology,2024-12-01,inpatient,99,99,99,99
+Nephrology,2024-12-01,outpatient,295,294,294,295
+Nephrology,2025-01-01,emergency,103,103,103,103
+Nephrology,2025-01-01,inpatient,116,115,115,116
+Nephrology,2025-01-01,outpatient,303,302,302,303
+Nephrology,2025-02-01,emergency,91,91,91,91
+Nephrology,2025-02-01,inpatient,98,98,98,98
+Nephrology,2025-02-01,outpatient,287,284,284,287
+Nephrology,2025-03-01,emergency,110,109,109,110
+Nephrology,2025-03-01,inpatient,101,101,101,101
+Nephrology,2025-03-01,outpatient,283,281,280,283
+Nephrology,2025-04-01,emergency,113,113,113,113
+Nephrology,2025-04-01,inpatient,95,94,94,95
+Nephrology,2025-04-01,outpatient,288,286,286,288
+Nephrology,2025-05-01,emergency,110,108,108,110
+Nephrology,2025-05-01,inpatient,102,102,102,102
+Nephrology,2025-05-01,outpatient,292,290,290,292
+Nephrology,2025-06-01,emergency,125,125,125,125
+Nephrology,2025-06-01,inpatient,96,95,95,96
+Nephrology,2025-06-01,outpatient,265,262,262,265
+Nephrology,2025-07-01,emergency,90,90,90,0
+Nephrology,2025-07-01,inpatient,102,100,100,0
+Nephrology,2025-07-01,outpatient,311,309,309,0
+Nephrology,2025-08-01,emergency,115,114,114,0
+Nephrology,2025-08-01,inpatient,107,107,107,0
+Nephrology,2025-08-01,outpatient,318,315,315,0
+Nephrology,2025-09-01,emergency,105,105,105,0
+Nephrology,2025-09-01,inpatient,98,98,98,0
+Nephrology,2025-09-01,outpatient,253,251,251,0
+Nephrology,2025-10-01,emergency,112,111,111,0
+Nephrology,2025-10-01,inpatient,123,123,123,0
+Nephrology,2025-10-01,outpatient,306,305,305,0
+Nephrology,2025-11-01,emergency,106,106,106,0
+Nephrology,2025-11-01,inpatient,110,110,110,0
+Nephrology,2025-11-01,outpatient,291,289,289,0
+Nephrology,2025-12-01,emergency,101,101,101,0
+Nephrology,2025-12-01,inpatient,93,93,93,0
+Nephrology,2025-12-01,outpatient,284,280,280,0
+Nephrology,2026-01-01,emergency,125,124,124,0
+Nephrology,2026-01-01,inpatient,118,118,118,0
+Nephrology,2026-01-01,outpatient,302,300,300,0
+Nephrology,2026-02-01,emergency,105,105,105,0
+Nephrology,2026-02-01,inpatient,91,91,91,0
+Nephrology,2026-02-01,outpatient,257,257,257,0
+Nephrology,2026-03-01,emergency,105,104,104,0
+Nephrology,2026-03-01,inpatient,133,132,132,0
+Nephrology,2026-03-01,outpatient,303,298,298,0
+Nephrology,2026-04-01,emergency,90,90,90,0
+Nephrology,2026-04-01,inpatient,123,123,123,0
+Nephrology,2026-04-01,outpatient,282,280,280,0
+Nephrology,2026-05-01,emergency,107,106,106,0
+Nephrology,2026-05-01,inpatient,113,111,111,0
+Nephrology,2026-05-01,outpatient,315,315,315,0
+Nephrology,2026-06-01,emergency,87,87,87,0
+Nephrology,2026-06-01,inpatient,101,101,101,0
+Nephrology,2026-06-01,outpatient,320,317,317,0
+Nephrology,2026-07-01,emergency,113,113,113,0
+Nephrology,2026-07-01,inpatient,96,96,96,0
+Nephrology,2026-07-01,outpatient,320,316,316,0
+Nephrology,2026-08-01,emergency,93,92,92,0
+Nephrology,2026-08-01,inpatient,98,98,98,0
+Nephrology,2026-08-01,outpatient,304,302,302,0
+Neurology,2024-09-01,emergency,91,91,91,91
+Neurology,2024-09-01,inpatient,71,71,71,71
+Neurology,2024-09-01,outpatient,240,237,237,240
+Neurology,2024-10-01,emergency,93,92,92,93
+Neurology,2024-10-01,inpatient,83,82,82,83
+Neurology,2024-10-01,outpatient,231,230,230,231
+Neurology,2024-11-01,emergency,89,89,89,89
+Neurology,2024-11-01,inpatient,81,81,81,81
+Neurology,2024-11-01,outpatient,226,225,225,226
+Neurology,2024-12-01,emergency,106,105,105,106
+Neurology,2024-12-01,inpatient,98,96,96,98
+Neurology,2024-12-01,outpatient,265,261,261,265
+Neurology,2025-01-01,emergency,87,87,87,87
+Neurology,2025-01-01,inpatient,97,97,97,97
+Neurology,2025-01-01,outpatient,248,244,244,248
+Neurology,2025-02-01,emergency,78,78,78,78
+Neurology,2025-02-01,inpatient,95,95,95,95
+Neurology,2025-02-01,outpatient,212,211,211,212
+Neurology,2025-03-01,emergency,98,98,98,98
+Neurology,2025-03-01,inpatient,95,93,93,95
+Neurology,2025-03-01,outpatient,264,260,260,264
+Neurology,2025-04-01,emergency,85,84,84,85
+Neurology,2025-04-01,inpatient,95,94,94,95
+Neurology,2025-04-01,outpatient,285,284,284,285
+Neurology,2025-05-01,emergency,86,86,86,86
+Neurology,2025-05-01,inpatient,107,105,105,107
+Neurology,2025-05-01,outpatient,280,277,277,280
+Neurology,2025-06-01,emergency,91,91,91,91
+Neurology,2025-06-01,inpatient,89,89,89,89
+Neurology,2025-06-01,outpatient,247,245,245,247
+Neurology,2025-07-01,emergency,89,89,89,0
+Neurology,2025-07-01,inpatient,103,102,102,0
+Neurology,2025-07-01,outpatient,275,275,275,0
+Neurology,2025-08-01,emergency,91,91,91,0
+Neurology,2025-08-01,inpatient,89,88,88,0
+Neurology,2025-08-01,outpatient,237,237,237,0
+Neurology,2025-09-01,emergency,92,92,92,0
+Neurology,2025-09-01,inpatient,77,77,77,0
+Neurology,2025-09-01,outpatient,280,280,280,0
+Neurology,2025-10-01,emergency,100,100,100,0
+Neurology,2025-10-01,inpatient,89,89,89,0
+Neurology,2025-10-01,outpatient,232,232,232,0
+Neurology,2025-11-01,emergency,79,79,79,0
+Neurology,2025-11-01,inpatient,87,87,87,0
+Neurology,2025-11-01,outpatient,226,225,225,0
+Neurology,2025-12-01,emergency,84,84,84,0
+Neurology,2025-12-01,inpatient,77,77,77,0
+Neurology,2025-12-01,outpatient,265,261,261,0
+Neurology,2026-01-01,emergency,106,106,106,0
+Neurology,2026-01-01,inpatient,92,92,92,0
+Neurology,2026-01-01,outpatient,257,256,256,0
+Neurology,2026-02-01,emergency,77,77,77,0
+Neurology,2026-02-01,inpatient,69,69,69,0
+Neurology,2026-02-01,outpatient,226,224,224,0
+Neurology,2026-03-01,emergency,79,79,79,0
+Neurology,2026-03-01,inpatient,83,83,83,0
+Neurology,2026-03-01,outpatient,236,235,235,0
+Neurology,2026-04-01,emergency,94,93,93,0
+Neurology,2026-04-01,inpatient,84,84,84,0
+Neurology,2026-04-01,outpatient,213,211,211,0
+Neurology,2026-05-01,emergency,84,84,84,0
+Neurology,2026-05-01,inpatient,74,74,74,0
+Neurology,2026-05-01,outpatient,215,215,215,0
+Neurology,2026-06-01,emergency,99,99,99,0
+Neurology,2026-06-01,inpatient,67,67,67,0
+Neurology,2026-06-01,outpatient,218,218,218,0
+Neurology,2026-07-01,emergency,84,83,83,0
+Neurology,2026-07-01,inpatient,85,84,84,0
+Neurology,2026-07-01,outpatient,251,250,250,0
+Neurology,2026-08-01,emergency,72,72,72,0
+Neurology,2026-08-01,inpatient,74,74,74,0
+Neurology,2026-08-01,outpatient,222,222,222,0
+Obstetrics and Gynaecology,2024-09-01,emergency,77,77,77,77
+Obstetrics and Gynaecology,2024-09-01,inpatient,73,73,73,73
+Obstetrics and Gynaecology,2024-09-01,outpatient,240,237,237,240
+Obstetrics and Gynaecology,2024-10-01,emergency,87,87,87,87
+Obstetrics and Gynaecology,2024-10-01,inpatient,73,73,73,73
+Obstetrics and Gynaecology,2024-10-01,outpatient,238,237,237,238
+Obstetrics and Gynaecology,2024-11-01,emergency,85,85,85,85
+Obstetrics and Gynaecology,2024-11-01,inpatient,66,65,65,66
+Obstetrics and Gynaecology,2024-11-01,outpatient,259,257,257,259
+Obstetrics and Gynaecology,2024-12-01,emergency,87,87,87,87
+Obstetrics and Gynaecology,2024-12-01,inpatient,98,97,97,98
+Obstetrics and Gynaecology,2024-12-01,outpatient,273,271,271,273
+Obstetrics and Gynaecology,2025-01-01,emergency,69,68,68,69
+Obstetrics and Gynaecology,2025-01-01,inpatient,90,90,90,90
+Obstetrics and Gynaecology,2025-01-01,outpatient,239,238,238,239
+Obstetrics and Gynaecology,2025-02-01,emergency,78,78,78,78
+Obstetrics and Gynaecology,2025-02-01,inpatient,77,77,77,77
+Obstetrics and Gynaecology,2025-02-01,outpatient,268,266,266,268
+Obstetrics and Gynaecology,2025-03-01,emergency,74,74,74,74
+Obstetrics and Gynaecology,2025-03-01,inpatient,73,73,73,73
+Obstetrics and Gynaecology,2025-03-01,outpatient,229,226,226,229
+Obstetrics and Gynaecology,2025-04-01,emergency,118,117,117,118
+Obstetrics and Gynaecology,2025-04-01,inpatient,92,92,92,92
+Obstetrics and Gynaecology,2025-04-01,outpatient,253,252,251,253
+Obstetrics and Gynaecology,2025-05-01,emergency,84,84,84,84
+Obstetrics and Gynaecology,2025-05-01,inpatient,93,92,92,93
+Obstetrics and Gynaecology,2025-05-01,outpatient,256,254,254,256
+Obstetrics and Gynaecology,2025-06-01,emergency,74,74,74,74
+Obstetrics and Gynaecology,2025-06-01,inpatient,81,80,80,81
+Obstetrics and Gynaecology,2025-06-01,outpatient,246,244,244,246
+Obstetrics and Gynaecology,2025-07-01,emergency,88,87,87,0
+Obstetrics and Gynaecology,2025-07-01,inpatient,97,97,97,0
+Obstetrics and Gynaecology,2025-07-01,outpatient,265,263,263,0
+Obstetrics and Gynaecology,2025-08-01,emergency,104,104,104,0
+Obstetrics and Gynaecology,2025-08-01,inpatient,87,87,87,0
+Obstetrics and Gynaecology,2025-08-01,outpatient,256,252,252,0
+Obstetrics and Gynaecology,2025-09-01,emergency,73,73,73,0
+Obstetrics and Gynaecology,2025-09-01,inpatient,86,86,86,0
+Obstetrics and Gynaecology,2025-09-01,outpatient,238,237,237,0
+Obstetrics and Gynaecology,2025-10-01,emergency,84,84,84,0
+Obstetrics and Gynaecology,2025-10-01,inpatient,92,91,91,0
+Obstetrics and Gynaecology,2025-10-01,outpatient,249,247,247,0
+Obstetrics and Gynaecology,2025-11-01,emergency,95,94,94,0
+Obstetrics and Gynaecology,2025-11-01,inpatient,94,93,93,0
+Obstetrics and Gynaecology,2025-11-01,outpatient,268,263,263,0
+Obstetrics and Gynaecology,2025-12-01,emergency,97,96,96,0
+Obstetrics and Gynaecology,2025-12-01,inpatient,93,92,92,0
+Obstetrics and Gynaecology,2025-12-01,outpatient,260,257,257,0
+Obstetrics and Gynaecology,2026-01-01,emergency,84,84,84,0
+Obstetrics and Gynaecology,2026-01-01,inpatient,89,89,89,0
+Obstetrics and Gynaecology,2026-01-01,outpatient,234,233,233,0
+Obstetrics and Gynaecology,2026-02-01,emergency,75,75,75,0
+Obstetrics and Gynaecology,2026-02-01,inpatient,84,84,84,0
+Obstetrics and Gynaecology,2026-02-01,outpatient,254,254,254,0
+Obstetrics and Gynaecology,2026-03-01,emergency,85,83,83,0
+Obstetrics and Gynaecology,2026-03-01,inpatient,86,86,86,0
+Obstetrics and Gynaecology,2026-03-01,outpatient,231,228,228,0
+Obstetrics and Gynaecology,2026-04-01,emergency,87,87,87,0
+Obstetrics and Gynaecology,2026-04-01,inpatient,99,99,99,0
+Obstetrics and Gynaecology,2026-04-01,outpatient,228,227,227,0
+Obstetrics and Gynaecology,2026-05-01,emergency,99,99,99,0
+Obstetrics and Gynaecology,2026-05-01,inpatient,94,94,94,0
+Obstetrics and Gynaecology,2026-05-01,outpatient,251,249,249,0
+Obstetrics and Gynaecology,2026-06-01,emergency,89,89,89,0
+Obstetrics and Gynaecology,2026-06-01,inpatient,87,87,87,0
+Obstetrics and Gynaecology,2026-06-01,outpatient,210,209,209,0
+Obstetrics and Gynaecology,2026-07-01,emergency,91,91,91,0
+Obstetrics and Gynaecology,2026-07-01,inpatient,86,86,86,0
+Obstetrics and Gynaecology,2026-07-01,outpatient,252,249,249,0
+Obstetrics and Gynaecology,2026-08-01,emergency,80,80,80,0
+Obstetrics and Gynaecology,2026-08-01,inpatient,84,84,84,0
+Obstetrics and Gynaecology,2026-08-01,outpatient,246,244,244,0
+Oncology,2024-09-01,emergency,122,121,121,122
+Oncology,2024-09-01,inpatient,152,147,147,152
+Oncology,2024-09-01,outpatient,353,350,350,353
+Oncology,2024-10-01,emergency,123,123,123,123
+Oncology,2024-10-01,inpatient,150,143,143,150
+Oncology,2024-10-01,outpatient,309,306,306,309
+Oncology,2024-11-01,emergency,111,111,111,111
+Oncology,2024-11-01,inpatient,155,148,148,155
+Oncology,2024-11-01,outpatient,327,323,323,327
+Oncology,2024-12-01,emergency,121,121,121,121
+Oncology,2024-12-01,inpatient,173,166,166,173
+Oncology,2024-12-01,outpatient,358,355,355,358
+Oncology,2025-01-01,emergency,134,133,133,134
+Oncology,2025-01-01,inpatient,163,154,154,163
+Oncology,2025-01-01,outpatient,361,358,358,361
+Oncology,2025-02-01,emergency,116,115,115,116
+Oncology,2025-02-01,inpatient,139,137,137,139
+Oncology,2025-02-01,outpatient,319,316,316,319
+Oncology,2025-03-01,emergency,120,120,120,120
+Oncology,2025-03-01,inpatient,176,165,165,176
+Oncology,2025-03-01,outpatient,345,344,344,345
+Oncology,2025-04-01,emergency,131,131,131,131
+Oncology,2025-04-01,inpatient,158,147,147,158
+Oncology,2025-04-01,outpatient,350,346,346,350
+Oncology,2025-05-01,emergency,111,110,110,111
+Oncology,2025-05-01,inpatient,164,157,157,164
+Oncology,2025-05-01,outpatient,332,330,330,332
+Oncology,2025-06-01,emergency,121,121,121,121
+Oncology,2025-06-01,inpatient,146,136,136,146
+Oncology,2025-06-01,outpatient,368,361,361,368
+Oncology,2025-07-01,emergency,125,123,123,0
+Oncology,2025-07-01,inpatient,192,180,180,0
+Oncology,2025-07-01,outpatient,345,340,340,0
+Oncology,2025-08-01,emergency,114,112,112,0
+Oncology,2025-08-01,inpatient,164,154,154,0
+Oncology,2025-08-01,outpatient,355,350,350,0
+Oncology,2025-09-01,emergency,111,110,110,0
+Oncology,2025-09-01,inpatient,178,166,166,0
+Oncology,2025-09-01,outpatient,303,301,301,0
+Oncology,2025-10-01,emergency,122,122,122,0
+Oncology,2025-10-01,inpatient,164,151,151,0
+Oncology,2025-10-01,outpatient,340,335,335,0
+Oncology,2025-11-01,emergency,127,127,127,0
+Oncology,2025-11-01,inpatient,153,146,146,0
+Oncology,2025-11-01,outpatient,362,358,358,0
+Oncology,2025-12-01,emergency,118,118,118,0
+Oncology,2025-12-01,inpatient,161,151,151,0
+Oncology,2025-12-01,outpatient,388,386,386,0
+Oncology,2026-01-01,emergency,128,128,128,0
+Oncology,2026-01-01,inpatient,189,179,179,0
+Oncology,2026-01-01,outpatient,352,348,348,0
+Oncology,2026-02-01,emergency,107,107,107,0
+Oncology,2026-02-01,inpatient,140,131,131,0
+Oncology,2026-02-01,outpatient,318,317,317,0
+Oncology,2026-03-01,emergency,120,120,120,0
+Oncology,2026-03-01,inpatient,168,153,153,0
+Oncology,2026-03-01,outpatient,412,404,404,0
+Oncology,2026-04-01,emergency,104,104,104,0
+Oncology,2026-04-01,inpatient,168,156,156,0
+Oncology,2026-04-01,outpatient,397,393,393,0
+Oncology,2026-05-01,emergency,167,167,167,0
+Oncology,2026-05-01,inpatient,165,157,157,0
+Oncology,2026-05-01,outpatient,346,342,342,0
+Oncology,2026-06-01,emergency,106,106,106,0
+Oncology,2026-06-01,inpatient,159,151,151,0
+Oncology,2026-06-01,outpatient,374,372,372,0
+Oncology,2026-07-01,emergency,107,107,107,0
+Oncology,2026-07-01,inpatient,138,136,136,0
+Oncology,2026-07-01,outpatient,353,350,350,0
+Oncology,2026-08-01,emergency,125,123,123,0
+Oncology,2026-08-01,inpatient,150,150,150,0
+Oncology,2026-08-01,outpatient,361,357,357,0
+Orthopaedics,2024-09-01,emergency,81,81,81,81
+Orthopaedics,2024-09-01,inpatient,86,86,86,86
+Orthopaedics,2024-09-01,outpatient,220,218,218,220
+Orthopaedics,2024-10-01,emergency,86,85,85,86
+Orthopaedics,2024-10-01,inpatient,93,93,93,93
+Orthopaedics,2024-10-01,outpatient,259,258,258,259
+Orthopaedics,2024-11-01,emergency,109,109,109,109
+Orthopaedics,2024-11-01,inpatient,82,82,82,82
+Orthopaedics,2024-11-01,outpatient,240,239,239,240
+Orthopaedics,2024-12-01,emergency,80,80,80,80
+Orthopaedics,2024-12-01,inpatient,88,88,88,88
+Orthopaedics,2024-12-01,outpatient,245,243,243,245
+Orthopaedics,2025-01-01,emergency,94,94,94,94
+Orthopaedics,2025-01-01,inpatient,106,106,106,106
+Orthopaedics,2025-01-01,outpatient,276,275,275,276
+Orthopaedics,2025-02-01,emergency,91,91,91,91
+Orthopaedics,2025-02-01,inpatient,84,84,84,84
+Orthopaedics,2025-02-01,outpatient,218,218,218,218
+Orthopaedics,2025-03-01,emergency,80,79,79,80
+Orthopaedics,2025-03-01,inpatient,92,92,92,92
+Orthopaedics,2025-03-01,outpatient,256,256,256,256
+Orthopaedics,2025-04-01,emergency,88,88,88,88
+Orthopaedics,2025-04-01,inpatient,88,88,88,88
+Orthopaedics,2025-04-01,outpatient,261,260,260,261
+Orthopaedics,2025-05-01,emergency,87,86,86,87
+Orthopaedics,2025-05-01,inpatient,97,97,97,97
+Orthopaedics,2025-05-01,outpatient,230,227,227,230
+Orthopaedics,2025-06-01,emergency,84,84,84,84
+Orthopaedics,2025-06-01,inpatient,84,84,84,84
+Orthopaedics,2025-06-01,outpatient,242,240,240,242
+Orthopaedics,2025-07-01,emergency,97,97,97,0
+Orthopaedics,2025-07-01,inpatient,78,78,78,0
+Orthopaedics,2025-07-01,outpatient,277,277,277,0
+Orthopaedics,2025-08-01,emergency,91,91,91,0
+Orthopaedics,2025-08-01,inpatient,80,80,80,0
+Orthopaedics,2025-08-01,outpatient,255,252,252,0
+Orthopaedics,2025-09-01,emergency,87,87,87,0
+Orthopaedics,2025-09-01,inpatient,89,89,89,0
+Orthopaedics,2025-09-01,outpatient,253,251,251,0
+Orthopaedics,2025-10-01,emergency,82,82,82,0
+Orthopaedics,2025-10-01,inpatient,86,86,86,0
+Orthopaedics,2025-10-01,outpatient,270,270,270,0
+Orthopaedics,2025-11-01,emergency,85,85,85,0
+Orthopaedics,2025-11-01,inpatient,91,91,91,0
+Orthopaedics,2025-11-01,outpatient,279,278,278,0
+Orthopaedics,2025-12-01,emergency,91,91,91,0
+Orthopaedics,2025-12-01,inpatient,91,91,91,0
+Orthopaedics,2025-12-01,outpatient,222,222,222,0
+Orthopaedics,2026-01-01,emergency,101,99,99,0
+Orthopaedics,2026-01-01,inpatient,86,86,86,0
+Orthopaedics,2026-01-01,outpatient,273,273,273,0
+Orthopaedics,2026-02-01,emergency,95,95,95,0
+Orthopaedics,2026-02-01,inpatient,69,69,69,0
+Orthopaedics,2026-02-01,outpatient,233,233,233,0
+Orthopaedics,2026-03-01,emergency,112,112,112,0
+Orthopaedics,2026-03-01,inpatient,128,126,126,0
+Orthopaedics,2026-03-01,outpatient,270,268,268,0
+Orthopaedics,2026-04-01,emergency,84,84,84,0
+Orthopaedics,2026-04-01,inpatient,102,102,102,0
+Orthopaedics,2026-04-01,outpatient,249,247,247,0
+Orthopaedics,2026-05-01,emergency,103,103,103,0
+Orthopaedics,2026-05-01,inpatient,93,93,93,0
+Orthopaedics,2026-05-01,outpatient,261,260,260,0
+Orthopaedics,2026-06-01,emergency,100,100,100,0
+Orthopaedics,2026-06-01,inpatient,113,113,113,0
+Orthopaedics,2026-06-01,outpatient,234,233,233,0
+Orthopaedics,2026-07-01,emergency,97,97,97,0
+Orthopaedics,2026-07-01,inpatient,83,83,83,0
+Orthopaedics,2026-07-01,outpatient,244,243,243,0
+Orthopaedics,2026-08-01,emergency,109,109,109,0
+Orthopaedics,2026-08-01,inpatient,92,91,91,0
+Orthopaedics,2026-08-01,outpatient,253,253,253,0
+Paediatrics,2024-09-01,emergency,114,114,114,114
+Paediatrics,2024-09-01,inpatient,124,124,124,124
+Paediatrics,2024-09-01,outpatient,311,308,308,311
+Paediatrics,2024-10-01,emergency,129,129,129,129
+Paediatrics,2024-10-01,inpatient,127,126,126,127
+Paediatrics,2024-10-01,outpatient,334,331,331,334
+Paediatrics,2024-11-01,emergency,117,117,117,117
+Paediatrics,2024-11-01,inpatient,126,126,126,126
+Paediatrics,2024-11-01,outpatient,309,307,307,309
+Paediatrics,2024-12-01,emergency,140,140,140,140
+Paediatrics,2024-12-01,inpatient,140,140,140,140
+Paediatrics,2024-12-01,outpatient,340,335,335,340
+Paediatrics,2025-01-01,emergency,144,142,142,144
+Paediatrics,2025-01-01,inpatient,122,122,122,122
+Paediatrics,2025-01-01,outpatient,343,340,340,343
+Paediatrics,2025-02-01,emergency,103,103,103,103
+Paediatrics,2025-02-01,inpatient,110,109,109,110
+Paediatrics,2025-02-01,outpatient,305,303,303,305
+Paediatrics,2025-03-01,emergency,99,98,98,99
+Paediatrics,2025-03-01,inpatient,104,103,103,104
+Paediatrics,2025-03-01,outpatient,346,342,342,346
+Paediatrics,2025-04-01,emergency,111,111,111,111
+Paediatrics,2025-04-01,inpatient,126,125,125,126
+Paediatrics,2025-04-01,outpatient,315,311,311,315
+Paediatrics,2025-05-01,emergency,129,129,129,129
+Paediatrics,2025-05-01,inpatient,108,108,108,108
+Paediatrics,2025-05-01,outpatient,352,350,350,352
+Paediatrics,2025-06-01,emergency,115,115,115,115
+Paediatrics,2025-06-01,inpatient,122,122,122,122
+Paediatrics,2025-06-01,outpatient,301,299,299,301
+Paediatrics,2025-07-01,emergency,121,121,121,0
+Paediatrics,2025-07-01,inpatient,109,109,109,0
+Paediatrics,2025-07-01,outpatient,324,321,321,0
+Paediatrics,2025-08-01,emergency,112,110,110,0
+Paediatrics,2025-08-01,inpatient,103,103,103,0
+Paediatrics,2025-08-01,outpatient,326,321,321,0
+Paediatrics,2025-09-01,emergency,126,126,126,0
+Paediatrics,2025-09-01,inpatient,114,114,114,0
+Paediatrics,2025-09-01,outpatient,311,308,308,0
+Paediatrics,2025-10-01,emergency,114,114,114,0
+Paediatrics,2025-10-01,inpatient,138,137,137,0
+Paediatrics,2025-10-01,outpatient,366,360,360,0
+Paediatrics,2025-11-01,emergency,144,143,143,0
+Paediatrics,2025-11-01,inpatient,110,110,110,0
+Paediatrics,2025-11-01,outpatient,311,308,308,0
+Paediatrics,2025-12-01,emergency,112,112,112,0
+Paediatrics,2025-12-01,inpatient,135,134,134,0
+Paediatrics,2025-12-01,outpatient,388,383,383,0
+Paediatrics,2026-01-01,emergency,118,117,117,0
+Paediatrics,2026-01-01,inpatient,121,121,121,0
+Paediatrics,2026-01-01,outpatient,341,336,336,0
+Paediatrics,2026-02-01,emergency,122,121,121,0
+Paediatrics,2026-02-01,inpatient,101,101,101,0
+Paediatrics,2026-02-01,outpatient,305,304,304,0
+Paediatrics,2026-03-01,emergency,113,112,112,0
+Paediatrics,2026-03-01,inpatient,112,110,110,0
+Paediatrics,2026-03-01,outpatient,331,325,325,0
+Paediatrics,2026-04-01,emergency,107,107,107,0
+Paediatrics,2026-04-01,inpatient,117,117,117,0
+Paediatrics,2026-04-01,outpatient,337,332,332,0
+Paediatrics,2026-05-01,emergency,114,114,114,0
+Paediatrics,2026-05-01,inpatient,104,102,102,0
+Paediatrics,2026-05-01,outpatient,359,355,355,0
+Paediatrics,2026-06-01,emergency,117,117,117,0
+Paediatrics,2026-06-01,inpatient,111,111,111,0
+Paediatrics,2026-06-01,outpatient,315,313,313,0
+Paediatrics,2026-07-01,emergency,104,103,103,0
+Paediatrics,2026-07-01,inpatient,119,119,119,0
+Paediatrics,2026-07-01,outpatient,354,350,350,0
+Paediatrics,2026-08-01,emergency,114,113,113,0
+Paediatrics,2026-08-01,inpatient,121,121,121,0
+Paediatrics,2026-08-01,outpatient,311,310,310,0
+Psychiatry,2024-09-01,emergency,101,100,100,101
+Psychiatry,2024-09-01,inpatient,88,87,87,88
+Psychiatry,2024-09-01,outpatient,276,272,272,276
+Psychiatry,2024-10-01,emergency,102,101,101,102
+Psychiatry,2024-10-01,inpatient,102,101,101,102
+Psychiatry,2024-10-01,outpatient,316,313,313,316
+Psychiatry,2024-11-01,emergency,91,90,90,91
+Psychiatry,2024-11-01,inpatient,79,78,78,79
+Psychiatry,2024-11-01,outpatient,253,252,252,253
+Psychiatry,2024-12-01,emergency,102,101,101,102
+Psychiatry,2024-12-01,inpatient,100,99,99,100
+Psychiatry,2024-12-01,outpatient,268,267,267,268
+Psychiatry,2025-01-01,emergency,90,90,90,90
+Psychiatry,2025-01-01,inpatient,100,100,100,100
+Psychiatry,2025-01-01,outpatient,259,257,257,259
+Psychiatry,2025-02-01,emergency,82,82,82,82
+Psychiatry,2025-02-01,inpatient,89,89,89,89
+Psychiatry,2025-02-01,outpatient,250,250,250,250
+Psychiatry,2025-03-01,emergency,107,107,107,107
+Psychiatry,2025-03-01,inpatient,93,93,93,93
+Psychiatry,2025-03-01,outpatient,316,313,313,316
+Psychiatry,2025-04-01,emergency,82,82,82,82
+Psychiatry,2025-04-01,inpatient,96,96,96,96
+Psychiatry,2025-04-01,outpatient,290,288,288,290
+Psychiatry,2025-05-01,emergency,104,104,104,104
+Psychiatry,2025-05-01,inpatient,93,93,93,93
+Psychiatry,2025-05-01,outpatient,263,260,260,263
+Psychiatry,2025-06-01,emergency,94,94,94,94
+Psychiatry,2025-06-01,inpatient,105,103,103,105
+Psychiatry,2025-06-01,outpatient,304,301,301,304
+Psychiatry,2025-07-01,emergency,103,103,103,0
+Psychiatry,2025-07-01,inpatient,72,72,72,0
+Psychiatry,2025-07-01,outpatient,258,257,257,0
+Psychiatry,2025-08-01,emergency,105,105,105,0
+Psychiatry,2025-08-01,inpatient,95,94,94,0
+Psychiatry,2025-08-01,outpatient,241,240,240,0
+Psychiatry,2025-09-01,emergency,89,89,89,0
+Psychiatry,2025-09-01,inpatient,88,88,88,0
+Psychiatry,2025-09-01,outpatient,260,259,259,0
+Psychiatry,2025-10-01,emergency,109,109,109,0
+Psychiatry,2025-10-01,inpatient,101,101,101,0
+Psychiatry,2025-10-01,outpatient,291,289,289,0
+Psychiatry,2025-11-01,emergency,95,95,95,0
+Psychiatry,2025-11-01,inpatient,81,80,80,0
+Psychiatry,2025-11-01,outpatient,276,276,276,0
+Psychiatry,2025-12-01,emergency,106,106,106,0
+Psychiatry,2025-12-01,inpatient,101,100,100,0
+Psychiatry,2025-12-01,outpatient,260,259,259,0
+Psychiatry,2026-01-01,emergency,102,101,101,0
+Psychiatry,2026-01-01,inpatient,85,85,85,0
+Psychiatry,2026-01-01,outpatient,285,283,283,0
+Psychiatry,2026-02-01,emergency,89,89,89,0
+Psychiatry,2026-02-01,inpatient,92,91,91,0
+Psychiatry,2026-02-01,outpatient,239,234,234,0
+Psychiatry,2026-03-01,emergency,86,86,86,0
+Psychiatry,2026-03-01,inpatient,91,90,90,0
+Psychiatry,2026-03-01,outpatient,296,291,291,0
+Psychiatry,2026-04-01,emergency,92,92,92,0
+Psychiatry,2026-04-01,inpatient,89,89,89,0
+Psychiatry,2026-04-01,outpatient,251,249,249,0
+Psychiatry,2026-05-01,emergency,97,95,95,0
+Psychiatry,2026-05-01,inpatient,105,105,105,0
+Psychiatry,2026-05-01,outpatient,266,264,264,0
+Psychiatry,2026-06-01,emergency,106,105,105,0
+Psychiatry,2026-06-01,inpatient,96,95,95,0
+Psychiatry,2026-06-01,outpatient,281,278,278,0
+Psychiatry,2026-07-01,emergency,95,95,95,0
+Psychiatry,2026-07-01,inpatient,118,117,117,0
+Psychiatry,2026-07-01,outpatient,261,261,261,0
+Psychiatry,2026-08-01,emergency,112,109,109,0
+Psychiatry,2026-08-01,inpatient,72,72,72,0
+Psychiatry,2026-08-01,outpatient,284,281,281,0
+Pulmonology,2024-09-01,emergency,103,103,103,103
+Pulmonology,2024-09-01,inpatient,104,104,104,104
+Pulmonology,2024-09-01,outpatient,269,268,268,269
+Pulmonology,2024-10-01,emergency,89,88,88,89
+Pulmonology,2024-10-01,inpatient,82,82,82,82
+Pulmonology,2024-10-01,outpatient,279,278,278,279
+Pulmonology,2024-11-01,emergency,115,115,115,115
+Pulmonology,2024-11-01,inpatient,95,95,95,95
+Pulmonology,2024-11-01,outpatient,255,252,252,255
+Pulmonology,2024-12-01,emergency,103,103,103,103
+Pulmonology,2024-12-01,inpatient,115,115,115,115
+Pulmonology,2024-12-01,outpatient,255,252,252,255
+Pulmonology,2025-01-01,emergency,98,97,97,98
+Pulmonology,2025-01-01,inpatient,109,109,109,109
+Pulmonology,2025-01-01,outpatient,256,256,256,256
+Pulmonology,2025-02-01,emergency,94,94,94,94
+Pulmonology,2025-02-01,inpatient,89,89,89,89
+Pulmonology,2025-02-01,outpatient,252,248,248,252
+Pulmonology,2025-03-01,emergency,94,94,94,94
+Pulmonology,2025-03-01,inpatient,91,91,91,91
+Pulmonology,2025-03-01,outpatient,292,292,291,292
+Pulmonology,2025-04-01,emergency,98,98,98,98
+Pulmonology,2025-04-01,inpatient,91,90,90,91
+Pulmonology,2025-04-01,outpatient,275,272,272,275
+Pulmonology,2025-05-01,emergency,88,88,88,88
+Pulmonology,2025-05-01,inpatient,118,118,118,118
+Pulmonology,2025-05-01,outpatient,280,278,278,280
+Pulmonology,2025-06-01,emergency,87,87,87,87
+Pulmonology,2025-06-01,inpatient,85,85,85,85
+Pulmonology,2025-06-01,outpatient,265,261,261,265
+Pulmonology,2025-07-01,emergency,86,86,86,0
+Pulmonology,2025-07-01,inpatient,96,96,96,0
+Pulmonology,2025-07-01,outpatient,276,274,274,0
+Pulmonology,2025-08-01,emergency,95,94,94,0
+Pulmonology,2025-08-01,inpatient,97,97,97,0
+Pulmonology,2025-08-01,outpatient,276,273,273,0
+Pulmonology,2025-09-01,emergency,85,85,85,0
+Pulmonology,2025-09-01,inpatient,86,86,86,0
+Pulmonology,2025-09-01,outpatient,264,263,263,0
+Pulmonology,2025-10-01,emergency,101,101,101,0
+Pulmonology,2025-10-01,inpatient,111,111,111,0
+Pulmonology,2025-10-01,outpatient,298,297,297,0
+Pulmonology,2025-11-01,emergency,89,89,89,0
+Pulmonology,2025-11-01,inpatient,91,91,91,0
+Pulmonology,2025-11-01,outpatient,273,271,271,0
+Pulmonology,2025-12-01,emergency,83,83,83,0
+Pulmonology,2025-12-01,inpatient,109,109,109,0
+Pulmonology,2025-12-01,outpatient,292,290,290,0
+Pulmonology,2026-01-01,emergency,96,95,95,0
+Pulmonology,2026-01-01,inpatient,93,92,92,0
+Pulmonology,2026-01-01,outpatient,301,297,297,0
+Pulmonology,2026-02-01,emergency,81,81,81,0
+Pulmonology,2026-02-01,inpatient,87,87,87,0
+Pulmonology,2026-02-01,outpatient,265,264,264,0
+Pulmonology,2026-03-01,emergency,111,111,111,0
+Pulmonology,2026-03-01,inpatient,113,112,112,0
+Pulmonology,2026-03-01,outpatient,273,271,271,0
+Pulmonology,2026-04-01,emergency,99,99,99,0
+Pulmonology,2026-04-01,inpatient,93,92,92,0
+Pulmonology,2026-04-01,outpatient,265,262,262,0
+Pulmonology,2026-05-01,emergency,136,134,134,0
+Pulmonology,2026-05-01,inpatient,94,94,94,0
+Pulmonology,2026-05-01,outpatient,340,337,337,0
+Pulmonology,2026-06-01,emergency,106,106,106,0
+Pulmonology,2026-06-01,inpatient,94,94,94,0
+Pulmonology,2026-06-01,outpatient,281,279,279,0
+Pulmonology,2026-07-01,emergency,97,97,97,0
+Pulmonology,2026-07-01,inpatient,121,120,120,0
+Pulmonology,2026-07-01,outpatient,306,306,306,0
+Pulmonology,2026-08-01,emergency,85,85,85,0
+Pulmonology,2026-08-01,inpatient,95,95,95,0
+Pulmonology,2026-08-01,outpatient,288,283,283,0
