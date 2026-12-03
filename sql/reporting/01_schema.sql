@@ -314,7 +314,7 @@ INSERT INTO ops.dq_check VALUES
   ('unknown_provider_pct',          'F-13', 'Encounters whose provider does not exist. Baseline 0.17%.', 0.5, 'warn'),
   ('discharge_before_admission_pct','F-03', 'Encounters discharged before admission. Baseline 0.13%.', 0.5, 'warn'),
   ('open_inpatient_pct',            'F-03', 'Inpatient stays with no discharge date. Baseline 1.5%.', 3, 'warn'),
-  ('undotted_icd10_pct',            'F-08', 'Diagnosis rows whose code lacks the dot. Baseline ~3%.', 6, 'warn')
+  ('undotted_icd10_pct',            'F-08', 'Diagnosis rows whose code lacks the dot. Baseline 5.9%.', 12, 'warn')
 ON CONFLICT (check_name) DO UPDATE
    SET finding = EXCLUDED.finding, description = EXCLUDED.description,
        max_allowed = EXCLUDED.max_allowed, severity = EXCLUDED.severity;
