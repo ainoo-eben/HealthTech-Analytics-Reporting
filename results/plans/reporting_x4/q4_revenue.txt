@@ -1,0 +1,18 @@
+Sort  (cost=22.20..22.98 rows=312 width=64) (actual time=0.284..0.295 rows=312 loops=1)
+  Sort Key: (CASE WHEN (a.specialty_key = '-1'::integer) THEN 'Unattributed (no matching encounter)'::text ELSE s.specialty_name END), a.month
+  Sort Method: quicksort  Memory: 48kB
+  Buffers: shared hit=10
+  ->  Hash Join  (cost=1.29..9.28 rows=312 width=64) (actual time=0.022..0.085 rows=312 loops=1)
+        Hash Cond: (a.specialty_key = s.specialty_key)
+        Buffers: shared hit=4
+        ->  Seq Scan on agg_revenue_month a  (cost=0.00..6.12 rows=312 width=36) (actual time=0.003..0.019 rows=312 loops=1)
+              Buffers: shared hit=3
+        ->  Hash  (cost=1.13..1.13 rows=13 width=17) (actual time=0.008..0.008 rows=13 loops=1)
+              Buckets: 1024  Batches: 1  Memory Usage: 9kB
+              Buffers: shared hit=1
+              ->  Seq Scan on dim_specialty s  (cost=0.00..1.13 rows=13 width=17) (actual time=0.002..0.003 rows=13 loops=1)
+                    Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=248
+Planning Time: 0.460 ms
+Execution Time: 0.339 ms

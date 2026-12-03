@@ -1,0 +1,13 @@
+specialty_name,eligible_discharges,rate_literal_pct,rate_inpatient_pct,rate_inpatient_excl_pct,rate_recommended_pct
+General Surgery,5912,49.60,15.68,15.85,16.12
+Cardiology,6700,49.91,15.04,15.10,15.30
+Oncology,10468,50.79,28.67,14.99,15.19
+General Medicine,11776,49.37,14.63,14.89,15.15
+Pulmonology,8172,49.02,15.12,14.76,14.95
+Emergency Medicine,8148,48.60,14.33,14.59,14.81
+Psychiatry,7848,48.51,14.66,14.55,14.72
+Nephrology,8692,48.67,14.41,14.55,14.71
+Neurology,7160,48.47,15.46,14.50,14.61
+Orthopaedics,7712,48.74,14.08,14.17,14.39
+Obstetrics and Gynaecology,7172,48.44,14.33,14.04,14.29
+Paediatrics,9912,49.54,13.77,13.86,14.08

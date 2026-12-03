@@ -1,0 +1,14 @@
+Reporting layer tests, 2026-12-03 08:08
+
+[PASS] 1. Idempotent: refresh twice, identical results
+       refresh exit 0; fingerprint identical: True
+[PASS] 2. Kill mid-way: previous data intact, next refresh succeeds
+       killed while running: True; server rolled back within 20s; data unchanged: True; next refresh exit 0; log (newest first): ['success', 'abandoned']
+[PASS] 3. Source untouched: refresh changes nothing in clinical; writes through the link are refused
+       clinical before {'objects': 16, 'rows': 1101518, 'writes': 2670039}, after {'objects': 16, 'rows': 1101518, 'writes': 2670039}; write attempt -> cannot execute INSERT in a read-only transaction
+[PASS] 4. History (SCD2): department change -> new row; past visits keep the old department
+       provider 3003 moved 227 -> 203; rows: [(227, '1900-01-01', '2026-12-03', False), (203, '2026-12-03', '9999-12-31', True)]; pre-upgrade visits still in dept 227: 856 -> 856
+[PASS] 5. Data gate: a source missing 10% of encounters is refused, previous data kept
+       refresh exit 1; data unchanged: True; message: Refresh stopped by data-quality gate: encounters_drop_pct = 9.999 (max 5)
+
+5 of 5 passed
