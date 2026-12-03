@@ -11,6 +11,7 @@ That is what a person waiting in a meeting experiences.
 
 Usage (from the repo root, with the container running):
   python scripts/benchmark.py --label source_x4 --queries "sql/source/q*.sql"
+  python scripts/benchmark.py --label reporting_x4 --queries "sql/reporting/queries/q*.sql"          --dbname reporting --search-path rpt
 """
 
 import argparse
@@ -26,31 +27,17 @@ from pathlib import Path
 
 import psycopg
 
+from common import connect as common_connect, read_env
+
 CONTAINER = "healthtech-db"
 
 
-def read_env(path=".env"):
-    """Read KEY=VALUE lines from .env (no extra dependency needed)."""
-    env = {}
-    for line in Path(path).read_text().splitlines():
-        line = line.strip()
-        if line and not line.startswith("#") and "=" in line:
-            key, value = line.split("=", 1)
-            env[key.strip()] = value.strip()
-    return env
+TARGET = {"dbname": None, "search_path": "clinical"}  # set from the command line
 
 
 def connect(env):
-    """Open a connection with the clinical schema on the search path."""
-    return psycopg.connect(
-        host="localhost",
-        port=env.get("POSTGRES_PORT", "5432"),
-        user=env["POSTGRES_USER"],
-        password=env["POSTGRES_PASSWORD"],
-        dbname=env["POSTGRES_DB"],
-        options="-c search_path=clinical",
-        autocommit=True,
-    )
+    """Open a connection to the database and schema being measured."""
+    return common_connect(env, TARGET["dbname"], TARGET["search_path"])
 
 
 def load_query(path):
@@ -120,11 +107,13 @@ def environment_facts(env):
             "SELECT name, setting, unit FROM pg_settings WHERE name IN "
             "('shared_buffers','work_mem','effective_cache_size',"
             "'max_parallel_workers_per_gather') ORDER BY name").fetchall()
+        schema = TARGET["search_path"]
         size = conn.execute(
             "SELECT pg_size_pretty(sum(pg_total_relation_size(c.oid))) "
             "FROM pg_class c JOIN pg_namespace n ON n.oid = c.relnamespace "
-            "WHERE n.nspname = 'clinical' AND c.relkind = 'r'").fetchone()[0]
-    lines = [f"- {version}", f"- clinical schema size: {size}"]
+            "WHERE n.nspname = %s AND c.relkind = 'r'", [schema]).fetchone()[0]
+        dbname = conn.info.dbname
+    lines = [f"- {version}", f"- database: {dbname}, schema measured: {schema} ({size})"]
     lines += [f"- {n} = {s}{(' ' + u) if u else ''}" for n, s, u in settings]
     return lines
 
@@ -139,7 +128,10 @@ def main():
     parser.add_argument("--no-cold", action="store_true",
                         help="skip the cold run (quick checks only)")
     parser.add_argument("--out", default="results")
+    parser.add_argument("--dbname", default=None, help="default: POSTGRES_DB from .env")
+    parser.add_argument("--search-path", default="clinical")
     args = parser.parse_args()
+    TARGET.update(dbname=args.dbname, search_path=args.search_path)
 
     env = read_env()
     files = sorted(glob.glob(args.queries))
@@ -166,7 +158,7 @@ def main():
             coldness = make_cold(env)
             cold_s, n_rows = run_once(env, sql)
             raw_rows.append([name, "cold", 1, f"{cold_s:.4f}", n_rows])
-            print(f"cold {cold_s:.2f}s ({coldness}); ", end="", flush=True)
+            print(f"cold {cold_s:.3f}s ({coldness}); ", end="", flush=True)
 
         warm = []
         for i in range(1, args.warm + 1):
@@ -182,7 +174,7 @@ def main():
             "p95": nearest_rank(warm, 95), "worst": max(warm),
         }
         summary.append(row)
-        print(f"warm median {row['median']:.2f}s, worst {row['worst']:.2f}s")
+        print(f"warm median {row['median']:.3f}s, worst {row['worst']:.3f}s")
 
     stamp = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
     with open(timings_dir / f"{args.label}_runs.csv", "w", newline="") as f:
@@ -190,7 +182,7 @@ def main():
         writer.writerow(["query", "kind", "run", "seconds", "rows"])
         writer.writerows(raw_rows)
 
-    fmt = lambda s: "n/a" if s is None else f"{s:.3f}"
+    fmt = lambda s: "n/a" if s is None else f"{s:.4f}"
     md = [f"# Timings: {args.label}", "", f"Measured {stamp}.", "",
           "## Environment", *environment_facts(env), "",
           "## Method",
