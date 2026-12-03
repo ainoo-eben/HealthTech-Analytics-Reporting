@@ -1,10 +1,10 @@
 # Data findings — HealthTech Analytics
 
-> **Status: profiling complete (sample extract).** Covers the schema constraint check, referential integrity, column profile, value distributions, time logic, duplicates and amounts, provider department history, specialty consistency, coding lag and revenue definitions. Timings of the four questions on the source are reported separately.
+> **Status: complete.** Profiling of the sample extract, plus the reporting layer's handling of every finding. Each "Planned" action below is now implemented in the reporting layer: see the cleaning rules in `docs/reporting_layer.md` (section 2) and the reconciliation below. Timings are in `docs/measurement_report.md`.
 
 > Author: Ainoo Ebenezer (Data Engineer)
 
-> Last updated: 2026-12-02
+> Last updated: 2026-12-03
 
 ## Summary
 
@@ -21,6 +21,8 @@ The clinical extract loads without a single rejected row, but **"loads cleanly" 
 |---|---|---|---|
 | Readmission rate (early rough count) | any visit within 30 days of any discharge (the brief's wording): **about 24%** | inpatient discharge followed by inpatient admission: **about 7%** | about 3.4× |
 | Revenue | amounts charged: **$265.3M** | amounts paid: **$183.6M** | about 31% |
+
+Measured in the reporting layer (sample, duplicates removed): literal definition **24.9%**; inpatient-to-inpatient **8.9%**; inpatient excluding deaths, transfers and planned readmissions **6.9%** (6.93% once duplicate registrations are matched, which finds 20 more readmissions). Oncology's inpatient rate falls from 21.8% to 7.0% when planned readmissions are excluded.
 
 For comparison, fixing the duplicate bills moves revenue by 0.33%. **These definitions need to be agreed before the numbers are used.** The data covers **1 September 2024 to 31 August 2026**.
 
@@ -39,7 +41,19 @@ Stage: CSV extract → `clinical` schema (`load.sql`), sample size.
 | CSV → clinical | providers | 318 | 0 | — |
 | CSV → clinical | specialties | 12 | 0 | — |
 
-Every value parsed into its declared type, so there are no malformed dates, booleans or amounts. Later stages (staging → reporting) will be added here.
+Every value parsed into its declared type, so there are no malformed dates, booleans or amounts.
+
+Stage: clinical → reporting layer (one refresh on the sample; `results/tests/reconciliation_sample.txt`). Every delta is explained; the same checks give 0 unexplained at ×4 and ×12, and the encounter, bill and charge lines run as **blocking checks on every refresh**.
+
+| Stage | Item | Source | Reporting | Delta | Reason |
+|---|---|---|---|---|---|
+| clinical → reporting | encounters | 138,688 | 138,426 | 262 | duplicate encounters quarantined (F-09) |
+| clinical → reporting | bills | 136,612 | 136,192 | 420 | exact duplicate bills quarantined (F-07) |
+| clinical → reporting | charged | $265,274,207.01 | $264,401,386.41 | $872,820.60 | the duplicate bills (F-07) |
+| clinical → reporting | paid | $183,612,932.65 | $183,016,148.43 | $596,784.22 | the duplicate bills (F-07) |
+| clinical → reporting | unattributed charges | $636,177.56 | $633,471.79 | $2,705.77 | one duplicate pair among the orphan bills (F-07); the rest kept as Unattributed (F-10) |
+| clinical → reporting | diagnosis rows | 255,612 | 253,510 links | 2,102 | 2,100 recorded twice in two code formats (F-08); 2 on duplicate encounters |
+| clinical → reporting | procedure rows | 126,377 | 126,377 | 0 | — |
 
 ## Findings, ranked by risk
 
