@@ -1,0 +1,14 @@
+                item                |    source     |   reporting   |  explained  | unexplained |                                          reason                                          
+------------------------------------+---------------+---------------+-------------+-------------+------------------------------------------------------------------------------------------
+ encounters (rows)                  |       1664256 |       1661042 |        3214 |           0 | duplicate encounters moved to rpt.quarantine_encounter (F-09)
+ bills (rows)                       |       1639344 |       1634304 |        5040 |           0 | exact duplicate bills moved to rpt.quarantine_billing (F-07)
+ charged ($)                        | 3183290484.12 | 3172816636.92 | 10473847.20 |        0.00 | charges of the duplicate bills (F-07)
+ paid ($)                           | 2203355191.80 | 2196193781.16 |  7161410.64 |        0.00 | payments of the duplicate bills (F-07)
+ charged, unattributed ($)          |    7634130.72 |    7601661.48 |    32469.24 |        0.00 | kept as Unattributed, not dropped (F-10); explained = duplicate copies among them (F-07)
+ diagnosis rows                     |       3067344 |       3067200 |         144 |           0 | rows on duplicate encounters: 144; no matching encounter: 0
+ diagnosis links (encounter x code) |       3067200 |       3042000 |       25200 |           0 | same diagnosis recorded twice on one encounter (both code formats), kept once (F-08)
+ procedure rows                     |       1516524 |       1516447 |          77 |           0 | rows on duplicate encounters: 77; no matching encounter: 0
+ Q1 summary visits                  |       1661042 |       1661042 |           0 |           0 | summary must equal the fact exactly
+ Q4 summary charged ($)             | 3172816636.92 | 3172816636.92 |           0 |        0.00 | summary must equal the fact exactly
+(10 rows)
+

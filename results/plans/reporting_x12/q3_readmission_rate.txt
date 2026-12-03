@@ -1,0 +1,22 @@
+Sort  (cost=75.86..75.89 rows=13 width=149) (actual time=0.735..0.737 rows=12 loops=1)
+  Sort Key: (round(((100.0 * (sum(a.readmitted) FILTER (WHERE (a.definition_key = 'inpatient_excl_matched'::text)))::numeric) / (sum(a.index_discharges) FILTER (WHERE (a.definition_key = 'inpatient_excl_matched'::text)))::numeric), 2)) DESC NULLS LAST, s.specialty_name
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=16
+  ->  HashAggregate  (cost=74.84..75.62 rows=13 width=149) (actual time=0.689..0.706 rows=12 loops=1)
+        Group Key: s.specialty_name
+        Batches: 1  Memory Usage: 24kB
+        Buffers: shared hit=10
+        ->  Hash Join  (cost=1.29..25.84 rows=1153 width=34) (actual time=0.027..0.326 rows=1153 loops=1)
+              Hash Cond: (a.specialty_key = s.specialty_key)
+              Buffers: shared hit=10
+              ->  Seq Scan on agg_readmission_month a  (cost=0.00..20.53 rows=1153 width=25) (actual time=0.005..0.103 rows=1153 loops=1)
+                    Buffers: shared hit=9
+              ->  Hash  (cost=1.13..1.13 rows=13 width=17) (actual time=0.010..0.011 rows=13 loops=1)
+                    Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on dim_specialty s  (cost=0.00..1.13 rows=13 width=17) (actual time=0.004..0.005 rows=13 loops=1)
+                          Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=260
+Planning Time: 0.600 ms
+Execution Time: 0.827 ms

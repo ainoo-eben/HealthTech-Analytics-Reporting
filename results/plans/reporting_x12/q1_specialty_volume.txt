@@ -1,0 +1,18 @@
+Sort  (cost=63.08..65.24 rows=864 width=43) (actual time=0.947..0.982 rows=864 loops=1)
+  Sort Key: s.specialty_name, a.month, a.visit_type
+  Sort Method: quicksort  Memory: 88kB
+  Buffers: shared hit=15
+  ->  Hash Join  (cost=1.29..20.93 rows=864 width=43) (actual time=0.031..0.257 rows=864 loops=1)
+        Hash Cond: (a.specialty_key = s.specialty_key)
+        Buffers: shared hit=9
+        ->  Seq Scan on agg_visits_month a  (cost=0.00..16.64 rows=864 width=34) (actual time=0.005..0.072 rows=864 loops=1)
+              Buffers: shared hit=8
+        ->  Hash  (cost=1.13..1.13 rows=13 width=17) (actual time=0.013..0.014 rows=13 loops=1)
+              Buckets: 1024  Batches: 1  Memory Usage: 9kB
+              Buffers: shared hit=1
+              ->  Seq Scan on dim_specialty s  (cost=0.00..1.13 rows=13 width=17) (actual time=0.004..0.005 rows=13 loops=1)
+                    Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=261
+Planning Time: 0.650 ms
+Execution Time: 1.062 ms
