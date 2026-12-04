@@ -1,4 +1,4 @@
-specialty_name,eligible_discharges,rate_literal_pct,rate_inpatient_pct,rate_inpatient_excl_pct,rate_recommended_pct
+specialty_name,eligible_discharges,rate_literal_pct,rate_inpatient_pct,rate_inpatient_excl_pct,rate_inpatient_excl_matched_pct
 General Surgery,1478,25.30,7.57,7.65,7.65
 Orthopaedics,1928,24.15,7.06,7.16,7.31
 Cardiology,1675,24.95,7.17,7.28,7.28

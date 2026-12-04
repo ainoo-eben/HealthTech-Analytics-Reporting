@@ -1,4 +1,4 @@
-specialty_name,eligible_discharges,rate_literal_pct,rate_inpatient_pct,rate_inpatient_excl_pct,rate_recommended_pct
+specialty_name,eligible_discharges,rate_literal_pct,rate_inpatient_pct,rate_inpatient_excl_pct,rate_inpatient_excl_matched_pct
 Cardiology,20100,82.03,32.74,33.21,33.75
 Neurology,21480,81.68,34.09,33.29,33.68
 General Surgery,17736,81.72,33.10,33.06,33.54

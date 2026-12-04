@@ -6,7 +6,8 @@
 --   literal                 the brief's wording: any discharge, any new encounter, same patient ID, 0-30 days
 --   inpatient               inpatient discharge (valid dates) -> inpatient admission, 0-30 days
 --   inpatient_excl          as inpatient, without stays ending in death, transfer or a planned readmission
---   inpatient_excl_matched  as inpatient_excl, linking duplicate registrations of the same person (F-04)
+--   inpatient_excl_matched  as inpatient_excl, linking duplicate registrations of the same person (F-04);
+--                           the recommended definition (docs/client_memo.md)
 -- Specialty = specialty at the time of the index (discharging) encounter. Duplicate encounters removed (F-09).
 
 SET search_path TO rpt;
@@ -20,8 +21,8 @@ SELECT s.specialty_name,
        round(100.0 * sum(a.readmitted) FILTER (WHERE a.definition_key = 'inpatient_excl')
                    / sum(a.index_discharges) FILTER (WHERE a.definition_key = 'inpatient_excl'), 2)         AS rate_inpatient_excl_pct,
        round(100.0 * sum(a.readmitted) FILTER (WHERE a.definition_key = 'inpatient_excl_matched')
-                   / sum(a.index_discharges) FILTER (WHERE a.definition_key = 'inpatient_excl_matched'), 2) AS rate_recommended_pct
+                   / sum(a.index_discharges) FILTER (WHERE a.definition_key = 'inpatient_excl_matched'), 2) AS rate_inpatient_excl_matched_pct
 FROM   agg_readmission_month a
 JOIN   dim_specialty         s USING (specialty_key)
 GROUP  BY s.specialty_name
-ORDER  BY rate_recommended_pct DESC NULLS LAST, s.specialty_name;
+ORDER  BY rate_inpatient_excl_matched_pct DESC NULLS LAST, s.specialty_name;
