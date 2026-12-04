@@ -42,8 +42,11 @@ def run(cmd):
 
 def psql(env, dbname, sql_file):
     """Run a .sql file with psql inside the container (00/01 use psql features: \\gexec, :variables)."""
-    run(["docker", "compose", "exec", "-T", "db", "psql", "-U", env["POSTGRES_USER"], "-d", dbname,
-         "-v", "ON_ERROR_STOP=1", "-q", "-f", f"/workspace/{sql_file.relative_to(ROOT).as_posix()}"])
+    # Show warnings and errors only: the "already exists, skipping" notices of a re-run are expected,
+    # and query results (-o /dev/null) are not needed. Errors still go to stderr and stop the run.
+    run(["docker", "compose", "exec", "-T", "-e", "PGOPTIONS=-c client_min_messages=warning", "db",
+         "psql", "-U", env["POSTGRES_USER"], "-d", dbname, "-v", "ON_ERROR_STOP=1", "-q", "-o", "/dev/null",
+         "-f", f"/workspace/{sql_file.relative_to(ROOT).as_posix()}"])
 
 
 def preflight():
