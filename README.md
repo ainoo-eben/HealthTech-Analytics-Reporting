@@ -46,7 +46,7 @@ sql/profiling/                             the queries behind every finding
 sql/source/                                Q1–Q4 on the clinical schema as-is
 sql/experiments/                           placement experiment (ADR-002)
 sql/reporting/                             reporting layer: setup, schema, refresh, queries, checks
-results/                                   answers, timings, query plans, test runs (aggregates only)
+results/                                   answers, timings, query plans, test runs (aggregates only; counts below 11 shown as "<11")
 decisions/                                 ADRs
 docs/                                      findings, ERDs, measurement report, memos, runbook
 ```
@@ -81,3 +81,7 @@ docker compose exec db psql -U healthtech -d reporting  -f /workspace/sql/report
 ```
 
 For 3× growth, repeat with `--factor 12` and `x12`, then run `run_all.py` again (it re-applies the read grant that reloading the source removes).
+
+## Data protection
+
+Patient-level data never enters the repository: `data/`, `.env` and working notes are gitignored, and only aggregate answers are committed. `scripts/export_answers.py` (and so `run_all.py`) writes any count of people, visits or bills between 1 and 10 as `<11`, so no exported group can single out a few patients. Rows with full identifiers exist only inside the databases (`clinical`, and the nightly copy in `staging`).
