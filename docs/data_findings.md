@@ -1,10 +1,10 @@
 # Data findings — HealthTech Analytics
 
-> **Status: complete.** Profiling of the sample extract, plus the reporting layer's handling of every finding. Each "Planned" action below is now implemented in the reporting layer: see the cleaning rules in `docs/reporting_layer.md` (section 2) and the reconciliation below. Timings are in `docs/measurement_report.md`.
+> **Status: complete.** Profiling of the sample extract, plus what the reporting layer does about every finding. The cleaning rules are summarised in `docs/reporting_layer.md` (section 2), and the reconciliation below shows the effect of each one. Timings are in `docs/measurement_report.md`.
 
 > Author: Ainoo Ebenezer (Data Engineer)
 
-> Last updated: 2026-12-03
+> Last updated: 2026-12-04
 
 ## Summary
 
@@ -65,7 +65,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** I queried Postgres's own catalog (`pg_constraint`) rather than trusting the comments in `schema.sql`. The result was 8 rows, all of type `p` (primary key). See `sql/profiling/01_declared_constraints.sql`. I inferred the 10 relationships from the `_id` column names and confirmed them against the schema comments and business meaning. `departments.hospital_id` is excluded because there is no hospitals table.
 - **Scale:** All 8 tables.
 - **Effect on the client's number:** This rule doesn't change a number by itself. It is **why** every finding below can exist.
-- **What I did about it:** I treat no relationship or rule as guaranteed, and I test each one in the data. Planned for the reporting layer: enforce keys and constraints there, without touching the clinical source.
+- **What I did about it:** I treat no relationship or rule in the source as guaranteed, and I test each one in the data. The reporting layer enforces them instead, without touching the source: primary keys, 12 foreign keys, CHECK constraints and one current row per provider (`sql/reporting/01_schema.sql`), plus 17 data-quality checks on every refresh, 9 of them blocking (`docs/improvement.md`).
 - **Residual risk:** New kinds of bad data can enter the source at any time. The reporting load needs checks on every refresh, not just a one-off clean-up.
 
 ### F-02: The "patient died" discharge flag is contradicted by later visits 73% of the time — Severity: High
@@ -74,7 +74,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** For each patient, I ordered the visits by admission date and used a window function (`LEAD`) to look at the next visit after each discharge. See `sql/profiling/07_time_logic.sql`.
 - **Scale:** 1,970 of 2,690 "expired" discharges.
 - **Effect on the client's number:** Readmission logic should exclude patients who died, and the system also records `planned_readmission` (4,961 encounters), which should be excluded from a readmission penalty measure. **Because the death flag is wrong this often, neither disposition value can be trusted without clinical review.** Using them would change the readmission rate in a direction we cannot validate. Ignoring them leaves known holes in the definition open.
-- **What I did about it:** Planned: report readmission both with and without disposition-based exclusions, stating the difference and why. The flag itself is left as recorded.
+- **What I did about it:** The flag is left as recorded. Q3 reports four readmission definitions side by side (`rpt.agg_readmission_month`), with and without the disposition-based exclusions, so the effect of trusting the flag is visible: 8.9% inpatient, 6.9% excluding deaths, transfers and planned readmissions. The flag goes to the client for review (`docs/client_memo.md`).
 - **Residual risk:** Either the disposition is mis-recorded, or patient IDs are reused or merged (see F-04). The data cannot tell which.
 
 ### F-03: Visit timelines contain impossible and incomplete dates — Severity: High
@@ -86,7 +86,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Length-of-stay checks by visit type and next-visit comparisons per patient. See `sql/profiling/07_time_logic.sql`.
 - **Scale:** Up to 2,069 encounters (1.5%; the three groups may overlap), concentrated in inpatient and emergency visits.
 - **Effect on the client's number:** Readmission is measured from discharge to the next admission. Negative stays and overlaps produce negative gaps. Open encounters can never start a readmission window, so their readmissions are silently missed.
-- **What I did about it:** Planned: flag these encounters in the reporting layer and state the rule applied to each in the readmission definition.
+- **What I did about it:** Flagged, not corrected: `discharge_before_admission` and `open_inpatient` in `rpt.fact_encounter.dq_flags`, and both are watched as warning checks (`discharge_before_admission_pct`, `open_inpatient_pct`). A stay with no discharge date is not an index discharge in any readmission definition.
 - **Residual risk:** Some overlaps may be legitimate transfers. They cannot be separated from duplicate records without more information.
 
 ### F-04: About 460 patients are registered more than once — Severity: High
@@ -95,7 +95,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Grouped patients on normalised first name, last name and date of birth. See `sql/profiling/08_duplicates.sql`. **Why these are not chance:** with 2,800 name combinations and about 34,000 possible birth dates, random coincidences would produce about 8–9 matching pairs among 40,520 patients. We see 462, about 50 times more.
 - **Scale:** 463 extra IDs (about 1.1% of the 40,506 patients with visits).
 - **Effect on the client's number:** Distinct patient counts (Q1) are overstated by up to about 1.1%. More importantly, **a readmission is missed when the return visit is recorded under the person's other ID**, so the readmission rate (Q3) is understated, in the direction that matters for the penalty.
-- **What I did about it:** Planned: build a patient-matching key in the reporting layer, keep the original IDs, and report readmission with and without matched identities.
+- **What I did about it:** `rpt.dim_patient.person_key` links registrations with the same normalised name and date of birth. The original patient IDs are kept. Q3 reports readmission with and without the matching (`inpatient_excl_matched`); matching finds 20 more readmissions in the sample.
 - **Residual risk:** Name plus date of birth is a heuristic. A few matches will be different people, and duplicates with a mistyped birth date are not caught.
 
 ### F-05: The specialty stored on each visit is the provider's current specialty, not the specialty at the time — Severity: Medium–High
@@ -107,7 +107,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Compared the three places specialty is recorded (visit, provider, department at the time), split by period and by movers versus non-movers. See `sql/profiling/11_specialty_consistency.sql`.
 - **Scale:** All specialty-based reporting. It affects movers' visits most (in the 14 months we can see, 3,649 visits, 4.5%, took place outside the provider's current department), plus about 1% disagreement across all visits.
 - **Effect on the client's number:** Grouping Q1, Q3 and Q4 by the stored visit specialty **puts movers' past visits under the specialty they have today**. That is exactly the error the compliance requirement is meant to prevent, and it is hidden in a column that appears trustworthy.
-- **What I did about it:** Planned: derive specialty at the time of the visit from the department recorded on the visit (from July 2025) and from reconstructed provider history before that (see F-06). The choice will be documented in a design decision record.
+- **What I did about it:** Each visit is attributed to the specialty at the time of the visit: from the department recorded on the visit (from July 2025), else from the provider's department history, else Unknown (`rpt.fact_encounter.department_source`). This changes the specialty of 4.4% of visits. Decision: ADR-006.
 - **Residual risk:** The conclusion is inferred from the comparison rather than documented by the source, so confidence is medium–high. The 1% background disagreement may be entry errors or genuine cross-cover visits and cannot be resolved from the data.
 
 ### F-06: Provider department history is fully recoverable only from 1 July 2025 — Severity: Medium–High (compliance)
@@ -127,7 +127,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
   | Moves before July 2025 | — | **Lost.** At the rate observed after the upgrade (about 2 movers a month), **about 20 providers (around 7%)** probably moved during the 10 unrecorded months without leaving a trace. By analogy with the 4.5% measured after the upgrade, **roughly 2,600 earlier visits** may be attributed to the wrong department. | Low (assumes a constant rate of moves) |
 
 - **Effect on the client's number:** Today, any report about the past that uses the provider's current department puts about **1 in 22 recent visits (4.5%)** in the wrong department, and an unknown share of earlier visits.
-- **What I did about it:** Planned: take the department from the visit itself from July 2025, track provider department changes from now on (as the brief requires), and label all earlier attributions as estimates. No history is invented.
+- **What I did about it:** The department comes from the visit itself from July 2025. `rpt.dim_provider` (SCD type 2) records every department change from the first refresh onwards. Earlier periods are back-filled from the visits and labelled as estimates (`confidence` low for providers who moved, medium otherwise). No history is invented. Decision: ADR-006; tested in `scripts/test_reporting.py`, test 4.
 - **Residual risk:** Earlier attributions remain estimates. Visits by the 240 encounters with unknown providers (F-13) cannot be tied to provider history, although those after July 2025 still carry a department.
 
 ### F-07: 420 bills are exact duplicates ($873k charged, $597k paid) — Severity: Medium–High
@@ -136,7 +136,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Counted bills per encounter, then compared amount, date and payer within each encounter. See `sql/profiling/08_duplicates.sql` and `12_coding_lag_revenue_dob.sql`.
 - **Scale:** 420 extra bills. **$872,820.60 charged and $596,784.22 paid (0.33% of each total).**
 - **Effect on the client's number:** Revenue by specialty (Q4) is overstated by these amounts if every bill is summed.
-- **What I did about it:** Planned: keep one copy per duplicate set, keep the removed copies traceable, and show the effect in the reconciliation.
+- **What I did about it:** One copy per duplicate set is kept. The other copies go to `rpt.quarantine_billing` with the ID of the kept bill, so they stay traceable. Revenue falls by $872,820.60 charged and $596,784.22 paid, and the reconciliation explains the difference to the cent. Watched as a warning check (`duplicate_bills_pct`).
 - **Residual risk:** A genuine second charge of the same amount on the same day would be wrongly removed. The pattern (always exactly two, always identical) makes this unlikely.
 
 ### F-08: The same diagnosis is stored under two code formats, and 2,100 visits carry it twice — Severity: Medium
@@ -145,7 +145,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Compared codes with descriptions, then grouped diagnoses per encounter after removing the dot. See `sql/profiling/06_value_distributions.sql` and `08_duplicates.sql`.
 - **Scale:** 17 of 20 diagnoses. 2,100 duplicate diagnosis rows.
 - **Effect on the client's number:** For "which conditions and treatments go together" (Q2), every combination is **split across two codes**, so counts are understated and the ranking can come out wrong. The 2,100 double-recorded visits **count their combinations twice**.
-- **What I did about it:** Planned: normalise codes to the standard dotted form (a deterministic mapping, high confidence) and keep one row per diagnosis per encounter.
+- **What I did about it:** All codes are normalised to the dotted form by `rpt.normalise_icd10` (a deterministic mapping, high confidence), and the bridge keeps one row per diagnosis per encounter (`rpt.bridge_encounter_diagnosis`). Watched as a warning check (`undotted_icd10_pct`).
 - **Residual risk:** Low. Procedure (CPT) codes were checked and are clean: 15 codes, 15 descriptions, one-to-one.
 
 ### F-09: 262 encounters are duplicates — Severity: Medium
@@ -154,7 +154,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Grouped encounters on those four fields. See `sql/profiling/08_duplicates.sql`.
 - **Scale:** 262 extra encounters (0.19%).
 - **Effect on the client's number:** Each adds a fake visit to volumes (Q1) and a **fake same-day readmission** (a gap of 0 days) to Q3. Some of the overlaps in F-03 are likely these duplicates.
-- **What I did about it:** Planned: flag them and count each duplicate pair once.
+- **What I did about it:** The lowest encounter ID in each duplicate set is kept. The others go to `rpt.quarantine_encounter` with the ID of the kept encounter, and their bills are re-pointed to it. Duplicate visits therefore no longer count as visits or as readmissions. Watched as a warning check (`duplicate_encounters_pct`).
 - **Residual risk:** Two genuine visits to the same provider on the same day are possible but rare.
 
 ### F-10: 311 bills belong to encounters that do not exist ($636k charged, $0 paid) — Severity: Medium
@@ -163,7 +163,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** An anti-join (`NOT EXISTS`) from billing to encounters, then profiling of ID ranges, dates and amounts. See `sql/profiling/02_implied_relationships.sql` and `03_orphan_details.sql`.
 - **Scale:** **$636,177.56 charged (0.24% of all charges). $0.00 paid**, compared with 69.2% paid overall.
 - **Effect on the client's number:** These bills have no visit, so no specialty, and a plain join drops them silently. If revenue means amounts charged, specialty totals understate charges by 0.24%. If it means amounts paid, the effect is zero.
-- **What I did about it:** Planned: keep them as an explicit "Unattributed" line so reporting totals reconcile to the source.
+- **What I did about it:** They are kept as an explicit "Unattributed (no matching encounter)" line in Q4, so revenue totals reconcile to the source. Watched as a warning check (`orphan_bills_pct`).
 - **Residual risk:** If they are real activity recorded in another system, revenue attribution is incomplete.
 
 ### F-11: Payment status labels do not match the amounts, and the revenue definition changes the total by 31% — Severity: Medium
@@ -182,7 +182,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Value distributions, typed amount checks and totals per definition. See `sql/profiling/06_value_distributions.sql`, `08_duplicates.sql` and `12_coding_lag_revenue_dob.sql`. (The text-based minimum and maximum in the column profile showed $100–$9,999, which was wrong. This is why amounts were rechecked as numbers.)
 - **Scale:** Status semantics affect all 136,612 bills. 718 bills have anomalous amounts.
 - **Effect on the client's number:** Revenue cannot be defined from `payment_status`. "Charged" versus "paid" changes total revenue by **about 31%**, a hundred times more than the duplicate bills.
-- **What I did about it:** Planned: define revenue from the amounts, not the status. Working assumption: **amount paid** (money actually received), with charges shown alongside. Investigate the negative charges (refunds or errors).
+- **What I did about it:** Revenue is calculated from the amounts, not the status. Q4 shows three measures side by side: charged, paid, and charged excluding write-offs. The recommended definition is amount paid (money actually received), to be agreed with finance (`docs/client_memo.md`). Zero or negative charges and payments above the charge are flagged on each bill (`rpt.fact_billing.dq_flags`); whether negative charges are refunds or errors is still unverified.
 - **Residual risk:** Without the finance team's definitions, the choice of revenue measure is a judgement and will be stated as such.
 
 ### F-12: Most "emergency" visits last several days — Severity: Medium (unverified)
@@ -191,7 +191,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Length of stay by visit type. See `sql/profiling/07_time_logic.sql`.
 - **Scale:** 23,128 encounters.
 - **Effect on the client's number:** If these are really admissions recorded as "emergency", the visit-type split in Q1 is wrong, and Q3 may under-count readmissions if only inpatient visits are treated as admissions.
-- **What I did about it:** Nothing changed. The visit type is reported as recorded, and the question goes to Dr. Mensah's team.
+- **What I did about it:** Nothing changed. The visit type is reported as recorded, and the question goes to Dr. Mensah's team (`docs/client_memo.md`).
 - **Residual risk:** It may be legitimate: patients held in the emergency department awaiting a bed. The data cannot distinguish the two.
 
 ### F-13: 335 encounters point to a patient or provider record that does not exist — Severity: Low–Medium
@@ -200,7 +200,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Anti-joins, then ID-range profiling, then a comparison with normal encounters. See `sql/profiling/02`, `03` and `04_orphan_encounters_activity.sql`.
 - **Scale:** 335 encounters (0.24%), with $539k charged and $382k paid.
 - **Effect on the client's number:** These are **real visits**. They match normal encounters on diagnoses (about 98%), procedures (59–60% vs 61%), billing (about 98%) and share paid (65–73% vs 69.4%). A plain join would drop them from Q1 volumes. Readmission still works, because linking visits needs only `patient_id`. The 240 provider-less visits cannot be tied to provider history.
-- **What I did about it:** Planned: keep every one, pointing broken references to an explicit "Unknown patient" / "Unknown provider" row (to be confirmed in a design decision record).
+- **What I did about it:** Every one is kept. Broken references point to an explicit "Unknown patient" or "Unknown provider" row (key -1) and are flagged (`unknown_patient`, `unknown_provider`). Both are watched as warning checks.
 - **Residual risk:** Demographics and provider details for these visits cannot be recovered from this data.
 
 ### F-14: 1,515 encounters have more than one "primary" diagnosis — Severity: Low–Medium
@@ -209,7 +209,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Counted primary diagnoses per encounter. See `sql/profiling/08_duplicates.sql`.
 - **Scale:** 1,515 encounters (1.1%).
 - **Effect on the client's number:** Any analysis based on "the primary diagnosis" (one candidate design for Q2) would count these visits 2–3 times. Some may be caused by the duplicate code formats in F-08.
-- **What I did about it:** Planned: input to the design decision on how diagnoses and procedures are related.
+- **What I did about it:** Kept as recorded (`is_primary` on `rpt.bridge_encounter_diagnosis`). Q2 pairs every diagnosis with every procedure through the encounter, so it does not depend on which diagnosis is primary. Decision: ADR-004.
 - **Residual risk:** Low once the Q2 design is chosen.
 
 ### F-15: Sex is coded ten different ways, and two codes are ambiguous — Severity: Low
@@ -218,7 +218,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Value distribution. See `sql/profiling/06_value_distributions.sql`.
 - **Scale:** All 40,520 patients. 6,712 cannot be mapped with confidence.
 - **Effect on the client's number:** None of the four questions uses sex. It matters for demographic reporting and for patient matching.
-- **What I did about it:** Planned: map the text variants, and map `1`/`2` to "unknown" unless the source system's convention is confirmed. The international standard says 1 = male, but systems differ.
+- **What I did about it:** The text variants are mapped to female, male or unknown in `rpt.dim_patient`. `1` and `2` are mapped to unknown until the source system's convention is confirmed. The international standard says 1 = male, but systems differ.
 - **Residual risk:** Low for this engagement.
 
 ### F-16: Impossible dates of birth and future-dated procedures — Severity: Low
@@ -227,7 +227,7 @@ Ranking rule: how much the problem can move a number leadership acts on (readmis
 - **How I detected it:** Column profile and date checks. See `sql/profiling/05_column_profile.sql`, `07_time_logic.sql` and `12_coding_lag_revenue_dob.sql`.
 - **Scale:** 98 impossible birth dates. 112 future-dated procedures.
 - **Effect on the client's number:** Low. Q2 combinations do not depend on the procedure date, and none of the four questions uses age.
-- **What I did about it:** Planned: flag them. Do not correct dates by guessing.
+- **What I did about it:** Flagged, not corrected: an impossible birth year (in the future, or more than 120 years before the data window) is stored as empty in `rpt.dim_patient`. Procedure dates are not carried into the reporting layer, because none of the four questions uses them.
 - **Residual risk:** Low.
 
 ## Looked wrong, is not wrong
