@@ -1,6 +1,6 @@
 # Entity-relationship diagrams
 
-Two diagrams: the clinical source as it is, and the reporting layer built from it. Both render on GitHub (Mermaid). The same diagrams are in `docs/erd.drawio` (one page each), for editing or exporting to PNG in draw.io.
+Two diagrams: the clinical source as it is, and the reporting layer built from it. Both render on GitHub (Mermaid). The same diagrams are in `docs/erd.drawio` (one page each, editable in draw.io) and exported as images: [erd-source.png](erd-source.png) and [erd-reporting.png](erd-reporting.png).
 
 ## 1. Source: the clinical schema (as delivered)
 
