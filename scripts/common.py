@@ -18,8 +18,11 @@ def read_env(path=ROOT / ".env"):
     return env
 
 
-def connect(env, dbname=None, search_path=None, autocommit=True):
-    """Open a connection to the given database (default: the clinical one)."""
+def connect(env, dbname=None, search_path=None, autocommit=True, application_name="healthtech-scripts"):
+    """Open a connection to the given database (default: the clinical one).
+
+    application_name labels the session in pg_stat_activity, so a running refresh can be found.
+    """
     options = f"-c search_path={search_path}" if search_path else ""
     return psycopg.connect(
         host="localhost",
@@ -29,4 +32,5 @@ def connect(env, dbname=None, search_path=None, autocommit=True):
         dbname=dbname or env["POSTGRES_DB"],
         options=options,
         autocommit=autocommit,
+        application_name=application_name,
     )

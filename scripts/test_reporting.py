@@ -1,7 +1,7 @@
 """Reliability tests for the reporting layer. Each prints PASS or FAIL with its evidence.
 
   1. Idempotent      : two refreshes on an unchanged source give identical results.
-  2. Kill mid-way    : killing a refresh half-way leaves the previous data intact; the next run succeeds.
+  2. Kill mid-way    : killing a refresh mid-transaction leaves the previous data intact; the next run succeeds.
   3. Source untouched: a refresh changes nothing in the clinical database; writing through the link fails.
   4. History (SCD2)  : a provider moving department gets a new history row; past visits keep the old one.
   5. Data gate       : a source that lost 10% of its encounters is refused; the previous data stays.
@@ -18,6 +18,7 @@ import sys
 import time
 
 from common import ROOT, connect, read_env
+from refresh import APP_NAME as REFRESH_APP
 
 PY = sys.executable
 REFRESH = [PY, str(ROOT / "scripts" / "refresh.py")]
@@ -71,16 +72,20 @@ def clinical_state():
     return {"objects": objects, "rows": rows, "writes": int(writes)}
 
 
-def wait_no_refresh_backend(db, timeout=180):
+def refresh_backends(c, db, min_seconds=0):
+    """Refresh sessions (found by application_name) whose transaction has run at least min_seconds."""
+    return c.execute("SELECT count(*) FROM pg_stat_activity WHERE datname = %s AND application_name = %s "
+                     "AND xact_start <= now() - make_interval(secs => %s)",
+                     [db, REFRESH_APP, min_seconds]).fetchone()[0]
+
+
+def wait_for(condition, timeout=180, what="condition"):
     start = time.monotonic()
-    with connect(ENV, db) as c:
-        while time.monotonic() - start < timeout:
-            n = c.execute("SELECT count(*) FROM pg_stat_activity WHERE datname = %s AND pid <> pg_backend_pid() "
-                          "AND state <> 'idle' AND query ILIKE %s", [db, "%work_mem%"]).fetchone()[0]
-            if n == 0:
-                return time.monotonic() - start
-            time.sleep(1)
-    raise RuntimeError("refresh backend did not stop")
+    while time.monotonic() - start < timeout:
+        if condition():
+            return time.monotonic() - start
+        time.sleep(0.5)
+    raise RuntimeError(f"timed out waiting for {what}")
 
 
 def test_idempotent():
@@ -95,10 +100,14 @@ def test_idempotent():
 def test_kill_midway():
     before = fingerprint()
     proc = subprocess.Popen(REFRESH, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, cwd=ROOT)
-    time.sleep(15)                          # about half-way through a ~35 s refresh at x4
-    still_running = proc.poll() is None
-    proc.kill()
-    waited = wait_no_refresh_backend("reporting")
+    with connect(ENV, "reporting") as c:
+        # kill once the refresh transaction has been writing for 3 s: mid-way at any scale
+        # (the shortest refresh, on the sample, takes about 13 s)
+        wait_for(lambda: refresh_backends(c, "reporting", 3) > 0 or proc.poll() is not None,
+                 what="the refresh transaction to start")
+        still_running = proc.poll() is None
+        proc.kill()
+        waited = wait_for(lambda: refresh_backends(c, "reporting") == 0, what="the server to roll back")
     after = fingerprint()
     r = refresh()
     with connect(ENV, "reporting") as c:

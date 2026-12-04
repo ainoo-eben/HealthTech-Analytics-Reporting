@@ -21,6 +21,7 @@ from common import ROOT, connect, read_env
 
 REFRESH_SQL = ROOT / "sql" / "reporting" / "02_refresh.sql"
 LOCK_ID = 4242  # any constant; identifies "a reporting refresh is running"
+APP_NAME = "reporting_refresh"  # the refresh session's name in pg_stat_activity (used by the tests)
 
 COUNTED_TABLES = [
     "staging.encounters", "staging.billing", "staging.diagnoses", "staging.procedures",
@@ -49,7 +50,7 @@ def main():
 
         start = time.perf_counter()
         try:
-            with connect(env, args.dbname, autocommit=False) as work:
+            with connect(env, args.dbname, autocommit=False, application_name=APP_NAME) as work:
                 with work.transaction():
                     work.execute("SELECT set_config('ops.refresh_id', %s, true)", [str(refresh_id)])
                     work.execute(sql)
