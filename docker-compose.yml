@@ -4,7 +4,7 @@
 
 services:
   db:
-    image: postgres:16
+    image: postgres:16.16                    # the version all timings were measured on
     container_name: healthtech-db
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
