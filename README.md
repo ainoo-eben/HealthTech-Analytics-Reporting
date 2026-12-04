@@ -27,7 +27,7 @@ Author: Ainoo Ebenezer (Data Engineer)
 | Q2 diagnosis–procedure pairs | 3.34 s / 10.51 s | 0.003 s / 0.005 s |
 | Q3 readmission rate | 1.71 s / 4.20 s | 0.005 s / 0.004 s |
 | Q4 revenue | 0.68 s / 1.28 s | 0.005 s / 0.005 s |
-| Nightly refresh | — | 37 s / 117 s |
+| Nightly refresh (median) | — | 36.8 s / 116.5 s |
 
 Warm medians, plus one cold run each; method in `docs/measurement_report.md`. Five reliability tests pass (`results/tests/`).
 
@@ -53,7 +53,7 @@ docs/                                      findings, ERDs, measurement report, m
 
 ## Reproduce
 
-Requires Docker and Python 3.13.
+Requires Docker and Python 3.13 (`.python-version`). The database image is pinned to `postgres:16.16`, the version all timings were measured on.
 
 ```powershell
 copy .env.example .env                                   # then set your own password
