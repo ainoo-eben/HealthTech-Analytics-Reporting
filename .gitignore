@@ -4,3 +4,6 @@ data/
 .env
 .venv/
 __pycache__/
+
+# default output of scripts/run_all.py (re-created on every run)
+results/answers/latest/
