@@ -69,7 +69,17 @@ Scheduling uses the server's own task scheduler, so nothing new is installed. Fo
 
 ## 4. Runbook
 
-**First-time setup** (from the repo root, container running, clinical data loaded):
+**One command** (from the repo root, container running, clinical data loaded): `scripts/run_all.py` runs the setup below (safe to re-run), the refresh, the reconciliation, and exports the Q1–Q4 answers. It stops at the first failure, and it does not export a report whose reconciliation is not all 0.
+
+```powershell
+.\.venv\Scripts\python scripts\run_all.py                                  # report in results/answers/latest/
+.\.venv\Scripts\python scripts\run_all.py --label reporting_x4             # named output folder
+.\.venv\Scripts\python scripts\run_all.py --skip-setup --no-export         # health check: refresh + reconciliation only
+```
+
+The nightly schedule runs `refresh.py` alone: setup is a one-time step and the reports are read from the database.
+
+**First-time setup, step by step** (what `run_all.py` does before the refresh):
 
 ```powershell
 python -m venv .venv; .\.venv\Scripts\python -m pip install -r requirements.txt
