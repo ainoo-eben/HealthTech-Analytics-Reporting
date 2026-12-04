@@ -38,6 +38,7 @@ schema.sql, load.sql, docker-compose.yml   given: clinical schema, loader, serve
 data/                                      given CSVs and scaled copies (gitignored: patient-level data)
 scripts/scale_up.py                        grows the sample with the same problems (ADR-001)
 scripts/benchmark.py                       cold + warm timings and query plans
+scripts/run_all.py                         one command: setup, refresh, reconcile, export Q1–Q4
 scripts/refresh.py                         nightly refresh runner (one transaction, logged)
 scripts/test_reporting.py                  reliability tests
 scripts/export_answers.py                  saves query answers as CSV
@@ -64,7 +65,11 @@ python -m venv .venv; .\.venv\Scripts\python -m pip install -r requirements.txt
 docker compose exec -w /workspace/data/scaled/x4 db psql -U healthtech -d healthtech -v ON_ERROR_STOP=1 -f /workspace/schema.sql
 docker compose exec -w /workspace/data/scaled/x4 db psql -U healthtech -d healthtech -v ON_ERROR_STOP=1 -f /workspace/load.sql
 
-# reporting layer
+# reporting layer and report, in one command:
+# setup -> refresh -> reconciliation (all 0) -> Q1–Q4 CSVs in results/answers/latest/
+.\.venv\Scripts\python scripts\run_all.py
+
+# or step by step
 docker compose exec db psql -U healthtech -d healthtech -f /workspace/sql/reporting/00_admin_setup.sql
 docker compose exec db psql -U healthtech -d reporting  -f /workspace/sql/reporting/01_schema.sql
 .\.venv\Scripts\python scripts\refresh.py
@@ -75,4 +80,4 @@ docker compose exec db psql -U healthtech -d reporting  -f /workspace/sql/report
 .\.venv\Scripts\python scripts\test_reporting.py
 ```
 
-For 3× growth, repeat with `--factor 12` and `x12`, then re-run `00_admin_setup.sql` (reloading the source removes its read grant) and the refresh.
+For 3× growth, repeat with `--factor 12` and `x12`, then run `run_all.py` again (it re-applies the read grant that reloading the source removes).
